@@ -122,7 +122,7 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:51.481Z",
+  "last_run": "2026-11-28T13:25:00.210Z",
   "last_status": "ok",
   "last_message": "1 recent items, 0 new",
   "item_count": 1
@@ -138,7 +138,7 @@
   "kind": "outbreak",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:15.221Z",
+  "last_run": "2026-11-28T13:25:05.992Z",
   "last_status": "ok",
   "last_message": "17 recent items, 0 new",
   "item_count": 17
@@ -154,7 +154,7 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:52.107Z",
+  "last_run": "2026-11-28T13:25:08.172Z",
   "last_status": "ok",
   "last_message": "30 recent items, 0 new",
   "item_count": 30
@@ -170,10 +170,10 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:57.784Z",
+  "last_run": "2026-11-28T13:25:03.637Z",
   "last_status": "ok",
-  "last_message": "20 recent items, 0 new",
-  "item_count": 20
+  "last_message": "22 recent items, 2 new",
+  "item_count": 22
  },
  {
   "id": "pubmed-cough-acoustics",
@@ -186,7 +186,7 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:54.656Z",
+  "last_run": "2026-11-28T13:25:11.225Z",
   "last_status": "ok",
   "last_message": "20 recent items, 0 new",
   "item_count": 20
@@ -202,7 +202,7 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:50.613Z",
+  "last_run": "2026-11-28T13:24:58.804Z",
   "last_status": "ok",
   "last_message": "15 recent items, 0 new",
   "item_count": 15
@@ -218,7 +218,7 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:48.629Z",
+  "last_run": "2026-11-28T13:24:56.969Z",
   "last_status": "error",
   "last_message": "Gemini model gemini-2.5-flash-lite not available",
   "item_count": 0
@@ -234,7 +234,7 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:55.346Z",
+  "last_run": "2026-11-28T13:25:01.241Z",
   "last_status": "error",
   "last_message": "Gemini failed: no model available",
   "item_count": 0
@@ -346,9 +346,9 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-11-28T10:10:49.818Z",
+  "last_run": "2026-11-28T13:25:07.148Z",
   "last_status": "ok",
-  "last_message": "40 recent items, 0 new",
+  "last_message": "40 recent items, 21 new",
   "item_count": 40
  },
  {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T10:10:58.479Z",
+ "updated_at": "2026-11-28T13:25:20.103Z",
  "insights": [
   {
    "id": "346346bfcaf32527",
@@ -31,6 +31,118 @@
    "diseases": [
     "scrub typhus"
    ]
+  },
+  {
+   "id": "c020028cf08fe85d",
+   "title": "Recruter un cabinet pour développer une application mobile d'exploitation du SIGRAMU",
+   "summary": "This tender seeks a consulting firm to develop a mobile application for the SIGRAMU health information system in Burkina Faso.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484359",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "BFA"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "7e42ef1464069294",
+   "title": "Essential Medicines, Medical Supplies, and Nutrition Commodities  Procurement",
+   "summary": "Contract awarded for the procurement of essential medicines, medical supplies, and nutrition commodities in Ethiopia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484257",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "ETH"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "e671d7f11a76f354",
+   "title": "Travaux de réhabilitation profonde des 3 centres de santé, équipés d’un système solaire et adduction d’eau (forage solaire) dans la province du Kongo Central",
+   "summary": "This tender involves the rehabilitation of three health centers equipped with solar power and water systems in the Kongo Central province of the Democratic Republic of Congo.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484293",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "COD"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "31002efb17595ab3",
+   "title": "Non-consulting services for International and Domestic One Health Conferences in 2027.（3.4.3）",
+   "summary": "This tender is for organizing international and domestic One Health conferences in China as part of an infectious disease preparedness project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483948",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "CHN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "663e22f8ebf4d9da",
+   "title": "Construction of One 5 Seat Latrine with hand Washing facility  at South Wollo Zone Borena Woreda Galemot Health Center by Borena woreda Finance Office.",
+   "summary": "Contract award for the construction of a latrine and handwashing facility at a health center in the South Wollo Zone of Ethiopia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484252",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "ETH"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "d776c10dbef4b985",
+   "title": "Procurement of Intelligent Microclimate Monitoring Equipment for Hainan Customs. (1.3.7)",
+   "summary": "Procurement notice for microclimate monitoring equipment in China under an infectious disease preparedness project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484172",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "CHN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "ff1f697e30757526",
+   "title": "Non-consulting service for Veterinary Training in Hainan Province in 2026. (3.7.2)",
+   "summary": "Non-consulting service tender for veterinary training in Hainan Province as part of an infectious disease project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484161",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "CHN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "4e34c50e57b1b2a7",
+   "title": "Consulting Service for Preliminary Design for Food Inspection and Testing Information Platform for Hainan Institute of Inspection and Testing Research.（1.3.2）",
+   "summary": "Consulting service tender for a food inspection and testing information platform in China.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484165",
+   "published_at": "2026-11-27T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "CHN"
+   ],
+   "diseases": []
   },
   {
    "id": "b2ee9506899e5190",
@@ -2135,6 +2247,20 @@
    "diseases": []
   },
   {
+   "id": "fbb354a0c4410b35",
+   "title": "Identification and validation of an ion homeostasis-related diagnostic gene signature for tuberculosis and exploratory analysis of SLC24A2.",
+   "summary": "Research study identifying an ion homeostasis-related diagnostic gene signature for tuberculosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42994032/",
+   "published_at": "2026-11-06T23:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
    "id": "630039af68f65dd3",
    "title": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo, Kenya and Nigeria",
    "summary": "An ongoing Bundibugyo virus disease outbreak in the Democratic Republic of the Congo has resulted in over 10,000 confirmed cases and high community mortality. Regional readiness and cross-border surveillance remain critical.",
@@ -2654,6 +2780,22 @@
    "kind": "research",
    "countries": [],
    "diseases": []
+  },
+  {
+   "id": "f54259092221ffad",
+   "title": "Lassa fever prediction using data from Nigeria's national surveillance registry.",
+   "summary": "Computational study utilizing national surveillance registry data for Lassa fever prediction in Nigeria.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42913160/",
+   "published_at": "2026-10-23T18:31:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "NGA"
+   ],
+   "diseases": [
+    "Lassa fever"
+   ]
   },
   {
    "id": "da9f539c100a8429",
