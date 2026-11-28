@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-11-28T16:06:46.809Z",
+ "updated_at": "2026-11-28T19:17:12.140Z",
  "insights": [
+  {
+   "id": "b33ea9f735a097cb",
+   "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+   "summary": "Global measles deaths reached a historic low, but Bolivia, Mexico, and the United States lost their measles elimination status according to the WHO.",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+   "published_at": "2026-11-27T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [
+    "BOL",
+    "MEX",
+    "USA"
+   ],
+   "diseases": [
+    "measles"
+   ]
+  },
   {
    "id": "346346bfcaf32527",
    "title": "Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.",
