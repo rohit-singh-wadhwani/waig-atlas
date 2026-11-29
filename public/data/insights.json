@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-11-29T10:12:21.456Z",
+ "updated_at": "2026-11-29T13:25:20.846Z",
  "insights": [
+  {
+   "id": "607e5862ef3454a7",
+   "title": "A deep learning spectral approach for stochastic modeling and neuro-computing framework of dengue transmission with partial immunity.",
+   "summary": "This study presents a deep learning and stochastic modeling framework to analyze dengue transmission dynamics considering partial immunity. It is useful for health AI teams developing transmission models.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43106805/",
+   "published_at": "2026-11-29T04:09:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
+  },
+  {
+   "id": "b8badc6d790fbca3",
+   "title": "Hiring of a firm to conduct rapid formative research, audience insight, media landscape mapping and strengthen accurate and responsible reporting on the Ebola outbreak across affected and at-risk countries",
+   "summary": "A contract award to conduct formative research and media landscape mapping to support accurate reporting on Ebola outbreaks in affected regions. This aids public health communication strategies.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484413",
+   "published_at": "2026-11-28T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "d242b56609f8f510",
+   "title": "Hiring of a firm to develop, test, translate and produce Ebola risk communication messages, materials and campaign content and to map trusted voices and develop briefing packs, scripts and content toolkits",
+   "summary": "A contract to develop and test Ebola risk communication messages, campaign materials, and content toolkits for affected and at-risk regions. It supports public health outbreak response efforts.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484411",
+   "published_at": "2026-11-28T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": [
+    "Ebola"
+   ]
+  },
   {
    "id": "b33ea9f735a097cb",
    "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
@@ -3578,18 +3620,6 @@
    "source_id": "pubmed-cough-acoustics",
    "source_name": "PubMed: cough acoustics",
    "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "3bfa829676563f56",
-   "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
-   "summary": "The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo is intensifying, with sustained transmission and continued increases in reported cases and deaths. Initially confined to the Mongbwalu health zone in Ituri Province, over the last two months, the outbreak has expande",
-   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614",
-   "published_at": "2026-08-01T10:13:28.000Z",
-   "source_id": "who-don",
-   "source_name": "WHO Disease Outbreak News",
-   "kind": "outbreak",
    "countries": [],
    "diseases": []
   }
