@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-11-29T16:05:11.641Z",
+ "updated_at": "2026-11-29T19:17:20.336Z",
  "insights": [
+  {
+   "id": "dba02d413c465ae2",
+   "title": "Measles vaccination has saved more lives than any childhood immunization over the past 50 years",
+   "summary": "Measles vaccination has averted more childhood deaths than any other immunization over the past 50 years. However, over 29 million children remained unvaccinated or under-immunized in 2025, leaving them vulnerable to the preventable disease.",
+   "url": "https://www.youtube.com/shorts/26K1Pfn9vVI",
+   "published_at": "2026-11-29T18:53:07.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [],
+   "diseases": [
+    "measles"
+   ]
+  },
   {
    "id": "607e5862ef3454a7",
    "title": "A deep learning spectral approach for stochastic modeling and neuro-computing framework of dengue transmission with partial immunity.",
