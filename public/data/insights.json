@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T10:42:51.246Z",
+ "updated_at": "2026-11-30T13:45:28.272Z",
  "insights": [
   {
    "id": "dba02d413c465ae2",
@@ -28,6 +28,20 @@
    "diseases": [
     "dengue"
    ]
+  },
+  {
+   "id": "48dcec8a2ec0ac8e",
+   "title": "Technical Consulting Services to Update the Seven (7) Towns Existing Feasibility Studies for Water Supply and Sanitation",
+   "summary": "Contract award for updating water supply and sanitation feasibility studies in seven towns in South Sudan.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484469",
+   "published_at": "2026-11-29T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SSD"
+   ],
+   "diseases": []
   },
   {
    "id": "b8badc6d790fbca3",
