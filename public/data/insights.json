@@ -1,6 +1,34 @@
 {
- "updated_at": "2026-12-01T08:51:38.003Z",
+ "updated_at": "2026-12-01T11:32:33.835Z",
  "insights": [
+  {
+   "id": "042b12722aec557b",
+   "title": "Ending AIDS starts with access",
+   "summary": "Recent statistics show significant drops in HIV infections and deaths since 2010, though millions still lack access to diagnosis and treatment. The WHO emphasizes the need to remove barriers and protect essential services to end AIDS.",
+   "url": "https://www.youtube.com/shorts/FyVIH6npzYI",
+   "published_at": "2026-12-01T10:19:06.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [],
+   "diseases": [
+    "HIV"
+   ]
+  },
+  {
+   "id": "ef84932736145839",
+   "title": "Supply and Delivery of Pharmaceutical Products -Solid Dosage Forms in 7 No. Lots",
+   "summary": "A contract award for the supply and delivery of pharmaceutical solid dosage forms in seven lots has been issued in Kenya under a health systems resilience project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00466380",
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "KEN"
+   ],
+   "diseases": []
+  },
   {
    "id": "dba02d413c465ae2",
    "title": "Measles vaccination has saved more lives than any childhood immunization over the past 50 years",
