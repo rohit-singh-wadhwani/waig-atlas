@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T11:32:33.835Z",
+ "updated_at": "2026-12-01T14:30:02.848Z",
  "insights": [
   {
    "id": "042b12722aec557b",
@@ -14,6 +14,62 @@
    "diseases": [
     "HIV"
    ]
+  },
+  {
+   "id": "8afb3ab581e5e149",
+   "title": "Access is key to ending AIDS, UN warns, in call to action",
+   "summary": "UN leaders warn that funding cuts and inequality threaten progress towards ending AIDS by 2030.",
+   "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+   "published_at": "2026-11-30T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [],
+   "diseases": [
+    "HIV/AIDS"
+   ]
+  },
+  {
+   "id": "e0b7ae0f3bd7e3aa",
+   "title": "Reproduction of IEC Materials to Support Community ActivitiesDMT",
+   "summary": "Mozambique has awarded a contract for reproducing IEC materials to support community health activities.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484569",
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "MOZ"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "91968bec068d344c",
+   "title": "Contractualisation par ED avec United States Pharmacopeia« USP »pour renforcer le niveau de maturité de l’autorité nationale de réglementation pharmaceutique (ACOREP) et poursuivre l’implémentation des activités de développment du laboratoire national CQM",
+   "summary": "The Democratic Republic of Congo contracted USP to strengthen national pharmaceutical regulatory maturity and quality control laboratories.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484709",
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "COD"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "33665f42f774fafd",
+   "title": "Travaux de Réhabilitation du laboratoire vétérinaire de Kinshasa",
+   "summary": "A contract was awarded for the rehabilitation of the veterinary laboratory in Kinshasa under a health emergency preparedness project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484614",
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "COD"
+   ],
+   "diseases": []
   },
   {
    "id": "ef84932736145839",
