@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T08:53:43.109Z",
+ "updated_at": "2026-12-02T11:35:14.416Z",
  "insights": [
   {
    "id": "bf668bbbc1e5906f",
@@ -17,6 +17,20 @@
    "diseases": [
     "Ebola",
     "bird flu"
+   ]
+  },
+  {
+   "id": "e6d1947f35e54564",
+   "title": "Large Language Model-Guided Evaluation of Clinical Pharmacology in Clinical Trial Protocols: A Proof-of-Concept Study with Rifampin.",
+   "summary": "This study evaluates the use of large language models to assist in reviewing clinical pharmacology protocols, specifically testing the approach using rifampin trials. It demonstrates a proof-of-concept for applying AI tools to streamline clinical trial evaluations.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120221/",
+   "published_at": "2026-12-02T05:33:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "Tuberculosis"
    ]
   },
   {
