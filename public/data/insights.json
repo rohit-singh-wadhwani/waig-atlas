@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T11:35:14.416Z",
+ "updated_at": "2026-12-02T14:39:14.873Z",
  "insights": [
   {
    "id": "bf668bbbc1e5906f",
@@ -59,6 +59,23 @@
    "countries": [],
    "diseases": [
     "HIV"
+   ]
+  },
+  {
+   "id": "1fa27e5bb7c43118",
+   "title": "Acquisition en deux (2) lots de 220 vials de sérum anti-diphtériques et de 220 vials de sérum antirabique pour le MSPP",
+   "summary": "A procurement notice was issued in Haiti for the acquisition of diphtheria and rabies antisera.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485023",
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "HTI"
+   ],
+   "diseases": [
+    "diphtheria",
+    "rabies"
    ]
   },
   {
