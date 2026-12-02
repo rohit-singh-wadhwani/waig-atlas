@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-02T05:30:36.869Z",
+ "updated_at": "2026-12-02T08:53:43.109Z",
  "insights": [
+  {
+   "id": "bf668bbbc1e5906f",
+   "title": "Are we prepared for the next pandemic?",
+   "summary": "A WHO interview discusses ongoing outbreak response, highlighting an Ebola virus outbreak in the Democratic Republic of the Congo and historical work on bird flu in Cambodia.",
+   "url": "https://www.youtube.com/watch?v=YwjZP39txoI",
+   "published_at": "2026-12-02T08:21:48.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [
+    "COD",
+    "KHM"
+   ],
+   "diseases": [
+    "Ebola",
+    "bird flu"
+   ]
+  },
   {
    "id": "bddbf3be1cd649b3",
    "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023.",
