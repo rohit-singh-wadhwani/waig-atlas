@@ -12,8 +12,6 @@ import { daysUntil, fmtDate, fmtTime, fmtUsd, scoreTone } from '../lib/format';
 import { personName } from '../lib/team';
 import type { GrantTracking, Project, ProjectMilestone } from '../lib/types';
 import { KINDS } from './Market';
-import { PrioritiesCard } from './tb/Priorities';
-import { latestTbPriorities } from '../lib/tb';
 import { isDone, statusOf } from '../lib/projects';
 
 export default function OverviewPage() {
@@ -25,7 +23,6 @@ export default function OverviewPage() {
   const tracking = useData(() => db.list<GrantTracking & { id: string }>('grant_tracking'), [], []);
   const projects = useData(() => db.list<Project>('projects'), [], []);
   const ms = useData(() => db.list<ProjectMilestone>('project_milestones'), [], []);
-  const tbPriorities = useData(latestTbPriorities, [], null);
 
   const open = grants.data.items.filter((g) => (daysUntil(g.deadline) ?? 1) >= 0);
   const strong = open.filter((g) => (g.score ?? 0) >= 70);
@@ -99,13 +96,12 @@ export default function OverviewPage() {
       <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4 mb-6">
         <KpiCard icon="coins" label="Open calls" value={open.length} foot={`${fmtUsd(open.reduce((s, g) => s + (g.amount_usd || 0), 0))} stated`} onClick={() => nav('/market')} />
         <KpiCard icon="clock" tint="orange" label="Closing in 30 days" value={closing.length} onClick={() => nav('/market')} />
-        <KpiCard icon="newspaper" tint="purple" label="Insights, last 7 days" value={recent.length} onClick={() => nav('/market')} />
+        <KpiCard icon="newspaper" tint="purple" label="Signals, last 7 days" value={recent.length} onClick={() => nav('/market')} />
         <KpiCard icon="alert" tint="red" label="Outbreak alerts (30d)" value={alerts.length} onClick={() => nav('/market')} />
         <KpiCard icon="folder" tint="green" label="Active projects" value={projects.data.filter((p) => ['active', 'scaling', 'applying'].includes(p.status)).length} onClick={() => nav('/projects')} />
         <KpiCard icon="calendar" tint="gray" label="Milestones due (45d)" value={due.length} foot={due[0] ? `next ${fmtDate(due[0].target_date, { day: 'numeric', month: 'short' })}` : undefined} />
       </div>
 
-      {tbPriorities.data && <div className="mb-6"><PrioritiesCard p={tbPriorities.data} /></div>}
 
       <div className="grid grid-cols-1 xl:grid-cols-[1.6fr_1fr] gap-6 mb-6">
         <Card>

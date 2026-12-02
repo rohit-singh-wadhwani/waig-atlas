@@ -1,10 +1,9 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { Card, CardHeader, ExtLink, cx } from '../../components/ui';
+import { ExtLink, cx } from '../../components/ui';
 import { fmtDate } from '../../lib/format';
 import { TbPriorities, TbPriorityPick } from '../../lib/tb';
 
-// The daily AI ranking of where to screen next, shown in the district list, inside a district, and on the Overview.
+// The daily AI ranking of where to screen next, shown in the district list and inside a district.
 
 const SIGNAL: Record<TbPriorityPick['signal'], { label: string; cls: string }> = {
   data: { label: 'From the figures', cls: 'bg-gray-100 text-gray-700' },
@@ -71,26 +70,5 @@ export function DistrictInsight({ pick, rank, total, onTown }: { pick: TbPriorit
       <div className="mt-3"><Factors pick={pick} /></div>
       <Towns pick={pick} onTown={onTown} />
     </section>
-  );
-}
-
-/** Overview: the top of today's ranking, linking into TB surveillance. */
-export function PrioritiesCard({ p, top = 5 }: { p: TbPriorities; top?: number }) {
-  return (
-    <Card>
-      <CardHeader title="Where to screen for TB next" subtitle={priorityInputs(p)} right={<Link to="/tb" className="text-sm text-brand-700 hover:underline whitespace-nowrap">Open TB surveillance</Link>} />
-      {p.summary && <p className="text-sm text-gray-800 mb-3">{p.summary}</p>}
-      <ol className="divide-y divide-gray-100">
-        {p.picks.slice(0, top).map((x, i) => (
-          <li key={x.district_id} className="py-2.5 flex gap-3">
-            <span className="w-5 text-sm text-gray-400 tabular-nums">{i + 1}</span>
-            <span className="min-w-0 flex-1">
-              <span className="flex items-start justify-between gap-2"><span className="font-medium text-gray-900">{x.district_name}</span><SignalTag s={x.signal} /></span>
-              <span className="block text-sm text-gray-600 mt-0.5">{x.why}</span>
-            </span>
-          </li>
-        ))}
-      </ol>
-    </Card>
   );
 }
