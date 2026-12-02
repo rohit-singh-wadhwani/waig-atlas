@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-02T02:39:17.395Z",
+ "updated_at": "2026-12-02T05:30:36.869Z",
  "insights": [
+  {
+   "id": "bddbf3be1cd649b3",
+   "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023.",
+   "summary": "A systematic analysis from the Global Burden of Disease Study 2023 estimates the global, regional, and national burden of dengue from 1990 to 2023.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
+   "published_at": "2026-12-01T23:32:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
+  },
   {
    "id": "042b12722aec557b",
    "title": "Ending AIDS starts with access",
