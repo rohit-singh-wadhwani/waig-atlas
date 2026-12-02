@@ -1,38 +1,6 @@
 {
- "updated_at": "2026-12-01T15:50:32.471Z",
+ "updated_at": "2026-12-02T03:56:58.996Z",
  "grants": [
-  {
-   "id": "8c2438b21ea61a28",
-   "title": "Global Infectious Diseases Research Training Program (D43 Clinical Trial Optional)",
-   "funder": "National Institutes of Health",
-   "summary": "This program funds research training opportunities to build scientific capacity in global infectious diseases. It is intended for academic and research institutions partnering in low- and middle-income countries.",
-   "amount_text": null,
-   "amount_usd": null,
-   "deadline": null,
-   "open_date": "2026-02-06",
-   "eligibility": "Higher education institutions and research organizations in eligible countries.",
-   "requirements": "Establish research training programs focused on infectious diseases.",
-   "countries": [
-    "GLOBAL"
-   ],
-   "regions": [],
-   "themes": [
-    "Infectious Diseases",
-    "Global Health",
-    "Research Training"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/361252",
-   "source_id": "grantsgov-global-health",
-   "source_name": "Grants.gov: global health",
-   "fetched_at": "2026-12-01T15:50:32.471Z",
-   "score": null,
-   "strengths": [],
-   "weaknesses": [],
-   "score_reason": null,
-   "fit": null,
-   "eligible_as": null,
-   "notes": null
-  },
   {
    "id": "f4a4ef7d5c8b0fd4",
    "title": "Science of Learning and Augmented Intelligence (SL)",
@@ -2950,6 +2918,44 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-12-01T04:35:40.636+00:00"
+  },
+  {
+   "id": "8c2438b21ea61a28",
+   "title": "Global Infectious Diseases Research Training Program (D43 Clinical Trial Optional)",
+   "funder": "National Institutes of Health",
+   "summary": "This program funds research training opportunities to build scientific capacity in global infectious diseases. It is intended for academic and research institutions partnering in low- and middle-income countries.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": null,
+   "open_date": "2026-02-06",
+   "eligibility": "Higher education institutions and research organizations in eligible countries.",
+   "requirements": "Establish research training programs focused on infectious diseases.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [
+    "Infectious Diseases",
+    "Global Health",
+    "Research Training"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/361252",
+   "source_id": "grantsgov-global-health",
+   "source_name": "Grants.gov: global health",
+   "fetched_at": "2026-12-01T15:50:32.471+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": null,
+   "sector": null,
+   "fit": null,
+   "eligible_as": null,
+   "geography": null,
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-01T15:50:47.052952+00:00"
   }
  ]
 }
