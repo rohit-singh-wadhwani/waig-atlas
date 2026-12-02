@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T22:59:00.450Z",
+ "updated_at": "2026-12-02T02:39:17.395Z",
  "insights": [
   {
    "id": "042b12722aec557b",
@@ -3717,18 +3717,6 @@
    "summary": "BMC infectious diseases. Lima AV, Kikoyo JN, Nkala B",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42983342/",
    "published_at": "2026-08-06T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
-   "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "591bde7b240136ad",
-   "title": "Unraveling the neuro-immune axis in cough hypersensitivity: from pathogenesis to synergistic management.",
-   "summary": "Frontiers in medicine. Shi D, He J, Huang Y",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42614292/",
-   "published_at": "2026-08-04T00:00:00.000Z",
    "source_id": "pubmed-cough-acoustics",
    "source_name": "PubMed: cough acoustics",
    "kind": "research",
