@@ -10,15 +10,13 @@ export const useMe = () => useContext(MeContext)!;
 
 const NAV: { to: string; label: string; icon: IconName; group?: string }[] = [
   { to: '/', label: 'Overview', icon: 'home' },
-  { to: '/grants', label: 'Funds & Grants', icon: 'coins', group: 'Market View' },
-  { to: '/health', label: 'Health Map', icon: 'globe', group: 'Market View' },
-  { to: '/insights', label: 'Latest Insights', icon: 'newspaper', group: 'Market View' },
-  { to: '/sources', label: 'Sources & Status', icon: 'rss', group: 'Market View' },
-  { to: '/tb', label: 'TB Surveillance', icon: 'activity', group: 'Disease Surveillance' },
   { to: '/projects', label: 'Projects', icon: 'folder', group: 'Project Dashboards' },
   { to: '/templates', label: 'Milestone Templates', icon: 'layers', group: 'Project Dashboards' },
+  { to: '/market', label: 'Market View', icon: 'globe', group: 'Intelligence' },
+  { to: '/tb', label: 'TB Surveillance', icon: 'activity', group: 'Intelligence' },
   { to: '/context', label: 'Org Context', icon: 'building', group: 'Settings' },
   { to: '/people', label: 'People', icon: 'users', group: 'Settings' },
+  { to: '/sources', label: 'Sources & Status', icon: 'rss', group: 'Settings' },
 ];
 
 export function Sidebar() {
@@ -77,7 +75,7 @@ export function Sidebar() {
               </button>
             </div>
             <div className="mt-4 text-[17px] text-gray-900 font-medium">WAIG Atlas</div>
-            <div className="text-[15px] text-gray-500">Grants · health intelligence · projects</div>
+            <div className="text-[15px] text-gray-500">Projects · funding · health intelligence</div>
           </>
         )}
       </div>

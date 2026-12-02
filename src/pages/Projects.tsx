@@ -6,11 +6,10 @@ import Icon from '../components/Icon';
 import { useData } from '../lib/hooks';
 import { db } from '../lib/store';
 import { createProject, milestoneProgress } from '../lib/projects';
-import { useWorld, NO_COUNTRIES } from '../lib/world';
+import { useWorld, NO_COUNTRIES, placeLabel } from '../lib/world';
 import { daysUntil, fmtDate } from '../lib/format';
 import { peopleOptions, personName, usePeople } from '../lib/team';
 import type { Checkpoint, MilestoneTemplate, Project, ProjectMilestone } from '../lib/types';
-import { placeLabel } from './Grants';
 import { isDone } from '../lib/projects';
 
 export const PROJECT_STATUS: { value: Project['status']; label: string; cls: string }[] = [

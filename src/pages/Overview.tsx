@@ -11,7 +11,7 @@ import { useWorld, NO_COUNTRIES } from '../lib/world';
 import { daysUntil, fmtDate, fmtTime, fmtUsd, scoreTone } from '../lib/format';
 import { personName } from '../lib/team';
 import type { GrantTracking, Project, ProjectMilestone } from '../lib/types';
-import { KINDS } from './Insights';
+import { KINDS } from './Market';
 import { PrioritiesCard } from './tb/Priorities';
 import { latestTbPriorities } from '../lib/tb';
 import { isDone, statusOf } from '../lib/projects';
@@ -49,8 +49,8 @@ export default function OverviewPage() {
         id: 'g' + iso, kind: 'Open calls', lng: c.lng, lat: c.lat, size: 5 + Math.min(12, Math.sqrt(list.length) * 3.5),
         color: best >= 70 ? '#316d6e' : best >= 45 ? '#eda100' : '#9ca3af',
         label: `${c.name}: ${list.length} open call${list.length > 1 ? 's' : ''}`, sub: `Best fit ${best || 'not scored'}`,
-        items: sorted.map((g) => ({ label: g.title, href: g.url, meta: `${g.score != null ? `fit ${g.score} · ` : ''}due ${fmtDate(g.deadline, { day: 'numeric', month: 'short' })}` })),
-        href: '#/grants', cta: 'Open Funds & Grants',
+        items: sorted.map((g) => ({ label: g.title, href: `#/market?open=${g.id}`, meta: `${g.score != null ? `fit ${g.score} · ` : ''}due ${fmtDate(g.deadline, { day: 'numeric', month: 'short' })}` })),
+        href: '#/market', cta: 'Open Market View',
       });
     });
     for (const a of alerts)
@@ -97,10 +97,10 @@ export default function OverviewPage() {
       </Card>
 
       <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4 mb-6">
-        <KpiCard icon="coins" label="Open calls" value={open.length} foot={`${fmtUsd(open.reduce((s, g) => s + (g.amount_usd || 0), 0))} stated`} onClick={() => nav('/grants')} />
-        <KpiCard icon="clock" tint="orange" label="Closing in 30 days" value={closing.length} onClick={() => nav('/grants')} />
-        <KpiCard icon="newspaper" tint="purple" label="Insights, last 7 days" value={recent.length} onClick={() => nav('/insights')} />
-        <KpiCard icon="alert" tint="red" label="Outbreak alerts (30d)" value={alerts.length} onClick={() => nav('/health')} />
+        <KpiCard icon="coins" label="Open calls" value={open.length} foot={`${fmtUsd(open.reduce((s, g) => s + (g.amount_usd || 0), 0))} stated`} onClick={() => nav('/market')} />
+        <KpiCard icon="clock" tint="orange" label="Closing in 30 days" value={closing.length} onClick={() => nav('/market')} />
+        <KpiCard icon="newspaper" tint="purple" label="Insights, last 7 days" value={recent.length} onClick={() => nav('/market')} />
+        <KpiCard icon="alert" tint="red" label="Outbreak alerts (30d)" value={alerts.length} onClick={() => nav('/market')} />
         <KpiCard icon="folder" tint="green" label="Active projects" value={projects.data.filter((p) => ['active', 'scaling', 'applying'].includes(p.status)).length} onClick={() => nav('/projects')} />
         <KpiCard icon="calendar" tint="gray" label="Milestones due (45d)" value={due.length} foot={due[0] ? `next ${fmtDate(due[0].target_date, { day: 'numeric', month: 'short' })}` : undefined} />
       </div>
@@ -120,7 +120,7 @@ export default function OverviewPage() {
           />
         </Card>
         <Card className="flex flex-col">
-          <CardHeader title="Best-fit deals" right={<Link to="/grants" className="text-sm text-brand-700">All grants</Link>} />
+          <CardHeader title="Best-fit deals" right={<Link to="/market" className="text-sm text-brand-700">All opportunities</Link>} />
           <ul className="divide-y divide-gray-100 -mx-1 flex-1">
             {[...open].sort((a, b) => (b.score ?? -1) - (a.score ?? -1)).slice(0, 6).map((g) => (
               <li key={g.id} className="py-3 px-1">
@@ -154,7 +154,7 @@ export default function OverviewPage() {
           {!due.length && <Empty icon="calendar" title="Nothing due soon" />}
         </Card>
         <Card>
-          <CardHeader title="Latest insights" right={<Link to="/insights" className="text-sm text-brand-700">All insights</Link>} />
+          <CardHeader title="Latest signals" right={<Link to="/market" className="text-sm text-brand-700">All signals</Link>} />
           <ul className="divide-y divide-gray-100">
             {insights.data.items.slice().sort((a, b) => b.published_at.localeCompare(a.published_at)).slice(0, 6).map((i) => {
               const k = KINDS.find((x) => x.value === i.kind) || KINDS[0];
@@ -169,7 +169,7 @@ export default function OverviewPage() {
               );
             })}
           </ul>
-          {!insights.loading && !insights.data.items.length && <Empty icon="newspaper" title="No insights fetched yet" />}
+          {!insights.loading && !insights.data.items.length && <Empty icon="newspaper" title="No signals fetched yet" />}
         </Card>
         <ChartCard title="Grant pipeline" subtitle="Calls we track, by status" labels={['Watching', 'Pursuing', 'Submitted', 'Won', 'Not funded']} series={[{ name: 'Calls', values: statusCounts }]} modes={['bars', 'donut']} height={250} />
       </div>

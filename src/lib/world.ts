@@ -64,3 +64,11 @@ export function useWorld() {
 export const NO_COUNTRIES: Country[] = [];
 
 export const REGIONS = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'];
+
+/** "Ghana, Kenya, Nigeria +2", or "Global" for multi-country calls. */
+export function placeLabel(iso: string[], countries: Country[]) {
+  if (!iso?.length) return '—';
+  if (iso.includes('GLOBAL')) return 'Global';
+  const names = iso.map((i) => countries.find((c) => c.iso3 === i)?.name || i);
+  return names.length > 3 ? `${names.slice(0, 3).join(', ')} +${names.length - 3}` : names.join(', ');
+}

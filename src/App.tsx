@@ -1,12 +1,10 @@
 import React, { useEffect, useState } from 'react';
-import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import type { Session } from '@supabase/supabase-js';
 import { MeContext, Shell } from './components/Layout';
 import { DEMO, meFromSession, supabase } from './lib/store';
 import OverviewPage from './pages/Overview';
-import GrantsPage from './pages/Grants';
-import HealthPage from './pages/Health';
-import InsightsPage from './pages/Insights';
+import MarketPage from './pages/Market';
 import SourcesPage from './pages/Sources';
 import ProjectsPage from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
@@ -49,15 +47,14 @@ export default function App() {
         <Shell>
           <Routes>
             <Route path="/" element={<OverviewPage />} />
-            <Route path="/grants" element={<GrantsPage />} />
-            <Route path="/health" element={<HealthPage />} />
-            <Route path="/tb" element={<TbPage />} />
-            <Route path="/insights" element={<InsightsPage />} />
-            <Route path="/sources" element={<SourcesPage />} />
             <Route path="/projects" element={<ProjectsPage />} />
             <Route path="/projects/:slug" element={<ProjectDetail />} />
             <Route path="/projects/:slug/:mid" element={<ProjectDetail />} />
             <Route path="/templates" element={<TemplatesPage />} />
+            <Route path="/market" element={<MarketPage />} />
+            {['/grants', '/health', '/insights'].map((p) => <Route key={p} path={p} element={<ToMarket />} />)}
+            <Route path="/tb" element={<TbPage />} />
+            <Route path="/sources" element={<SourcesPage />} />
             <Route path="/context" element={<OrgContextPage />} />
             <Route path="/people" element={<PeoplePage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
@@ -66,4 +63,10 @@ export default function App() {
       </HashRouter>
     </MeContext.Provider>
   );
+}
+
+/** The old Funds & Grants, Health Map and Insights addresses (and links like /grants?open=id) now open Market View. */
+function ToMarket() {
+  const { search } = useLocation();
+  return <Navigate to={{ pathname: '/market', search }} replace />;
 }

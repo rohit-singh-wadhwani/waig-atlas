@@ -9,12 +9,11 @@ import { Attachments, Comments } from '../components/Collab';
 import { useData, useLocalPref } from '../lib/hooks';
 import { db, uid } from '../lib/store';
 import { addMilestone, checkpointDone, flowOf, isDone, KIND_DOT, lostBefore, milestoneProgress, statusOf } from '../lib/projects';
-import { useWorld, NO_COUNTRIES } from '../lib/world';
+import { useWorld, NO_COUNTRIES, placeLabel } from '../lib/world';
 import { daysUntil, fmtDate, fmtTime, relDays } from '../lib/format';
 import { NEW_TEAM, peopleOptions, personName, pickTeam, teamOptions, usePeople } from '../lib/team';
 import type { Checkpoint, MilestoneTemplate, Page, Project, ProjectMilestone } from '../lib/types';
 import { PROJECT_STATUS } from './Projects';
-import { placeLabel } from './Grants';
 
 const NotionEditor = React.lazy(() => import('../components/NotionEditor'));
 
