@@ -294,10 +294,6 @@ function ProgressSlider({ value, onCommit }: { value: number; onCommit: (v: numb
   );
 }
 
-export function slugId(h: string) {
-  return 'h-' + h.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-}
-
 function ConfigureMilestones({ open, onClose, project, milestones }: { open: boolean; onClose: () => void; project: Project; milestones: ProjectMilestone[] }) {
   const me = useMe();
   const templates = useData(() => db.list<MilestoneTemplate>('milestone_templates'), [], []);

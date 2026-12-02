@@ -246,7 +246,7 @@ export default function Explorer({ data, goTab }: { data: TbData; goTab: (t: str
             onGo={(c) => { if (c.district_id) { setDistrictId(c.district_id); if (c.town) setGoTown({ district: c.district_id, town: c.town }); } }} />}
           {!d && <GhanaPanel tasks={tasks.data} onHotspot={goHotspot} field={field} roles={roles.data} scoped={!!scope}
             list={scope?.districts ? list.filter((x) => scope.districts!.has(x.id)) : list} nat={nat} natRate={natRate} rank={rank} campaigns={campaigns.data} notified={dist.data.notifiedDistricts} onOpen={setDistrictId} goTab={goTab} priorities={data.priorities.data} />}
-          {d && !town && <DistrictPanel tasks={tasks.data} field={field.get(d.id) || null} onCampaign={(id) => { setFlag(id); panelRef.current?.scrollTo({ top: 0, behavior: 'smooth' }); }} roles={roles.data} d={d} det={det} loading={detail.loading} rank={rank} n={list.length} venues={venues} campaigns={campaigns.data.filter((c) => c.district_id === d.id)} onTown={(t) => setTKey(townKey(t))} rules={rules} natRate={natRate} priorities={data.priorities.data} />}
+          {d && !town && <DistrictPanel tasks={tasks.data} field={field.get(d.id) || null} onCampaign={(id) => { setFlag(id); panelRef.current?.scrollTo({ top: 0, behavior: 'smooth' }); }} roles={roles.data} d={d} det={det} loading={detail.loading} rank={rank} n={list.length} campaigns={campaigns.data.filter((c) => c.district_id === d.id)} onTown={(t) => setTKey(townKey(t))} rules={rules} natRate={natRate} priorities={data.priorities.data} />}
           {d && town && !planning && !created && (
             <TownPanel tasks={tasks.data} roles={roles.data} pickSuggested={pickSuggested} d={d} town={town} venues={hexVenues} hexes={townHexes} selHex={selHex} clearHex={() => { setSelHex([]); setPins([]); }} pins={pins} setPins={setPins} pinMode={pinMode} setPinMode={setPinMode} spots={spots} facilities={det?.facilities.filter((f) => distKm(f, town) <= town.radius_km + 3).sort((a, b) => distKm(a, town) - distKm(b, town)) || []}
               picked={picked} toggle={toggle} campaigns={campaigns.data.filter((c) => c.district_id === d.id && c.town === town.name)} onPlan={() => setPlanning(true)} />
@@ -378,8 +378,8 @@ function MapLegend({ level, breaks, flags }: { level: 'ghana' | 'district' | 'to
   const note = level === 'district' ? 'Each area is the part of the district nearest to that town, village or suburb (OpenStreetMap). Grey: no people mapped.'
     : level === 'town' ? 'Blank parts of the town area have no people mapped by WorldPop (farmland, forest, water).' : null;
   return (
-    <div className="relative flex items-center gap-x-2.5 text-xs text-gray-600 mt-2.5 shrink-0">
-      <span className="font-medium text-gray-700 whitespace-nowrap">{level === 'ghana' ? 'Cases per 100k people a year' : level === 'district' ? 'Town areas: cases per km² a year' : 'Cases per km² a year'}</span>
+    <div className="relative flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-xs text-gray-600 mt-2.5 shrink-0">
+      <span className="font-medium text-gray-700">{level === 'ghana' ? 'Cases per 100k people a year' : level === 'district' ? 'Town areas: cases per km² a year' : 'Cases per km² a year'}</span>
       {labels.length > 0 && (
         <span className="inline-flex items-center gap-1.5 whitespace-nowrap tabular-nums">
           <span>&lt; {fmt(breaks[0])}</span>
@@ -473,7 +473,7 @@ function GhanaPanel({ tasks, onHotspot, field, roles, scoped, list, nat, natRate
 }
 
 // ---------------- level 2: district ----------------
-function DistrictPanel({ tasks, field, onCampaign, roles, d, det, loading, rank, n, venues, campaigns, onTown, rules, natRate, priorities }: { tasks: TbTask[]; field: FieldStats | null; onCampaign: (id: string) => void; roles: TbStaffRole[]; priorities: TbPriorities | null; natRate: number | null; d: TbDistrict; det: any; loading: boolean; rank: Record<string, Map<string, number>>; n: number; venues: TbVenue[]; campaigns: TbCampaign[]; onTown: (t: TbTown) => void; rules: any }) {
+function DistrictPanel({ tasks, field, onCampaign, roles, d, det, loading, rank, n, campaigns, onTown, rules, natRate, priorities }: { tasks: TbTask[]; field: FieldStats | null; onCampaign: (id: string) => void; roles: TbStaffRole[]; priorities: TbPriorities | null; natRate: number | null; d: TbDistrict; det: any; loading: boolean; rank: Record<string, Map<string, number>>; n: number; campaigns: TbCampaign[]; onTown: (t: TbTown) => void; rules: any }) {
   const a = APPROACH[d.approach];
   const reported = useData(loadReportedRegions, [], {} as Record<string, { period: string; tb: number }[]>);
   const series = reported.data[d.region] || null;
@@ -847,24 +847,10 @@ const monthOf = (iso: string, year = false) => new Date(`${iso.slice(0, 7)}-01T0
 const spanWords = (f: FieldStats) => `${monthOf(f.first)}–${monthOf(f.last, true)}`;
 const oneIn = (found: number, screened: number) => (found > 0 ? `1 in ${fmtInt(screened / found)}` : 'none found');
 
-/** Made-up cascade for a district no campaign has reported from yet, so every list row works the same way for the
- *  demo. Deterministic per district (screening a few times its expected yearly cases) and always labelled as sample. */
-function sampleCascade(d: TbDistrict): Record<string, number> {
-  let h = 0;
-  for (const ch of d.id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const r = (k: number) => ((h >>> k) % 1000) / 1000;
-  const screened = Math.round(d.expected * (4 + 4 * r(0)));
-  const presumptive = Math.round(screened * (0.3 + 0.15 * r(3)));
-  const tested = Math.round(presumptive * (0.55 + 0.2 * r(6)));
-  const confirmed = Math.round(tested * (0.08 + 0.1 * r(9)));
-  return { screened, presumptive, tested, confirmed, started_treatment: Math.round(confirmed * (0.85 + 0.15 * r(12))) };
-}
-
-/** One district in "Where to screen next": the same row for every district and every ordering. The funnel shows our
- *  reported results where campaigns have reported, and sample figures elsewhere. */
+/** One district in "Where to screen next": the same row for every district and every ordering. The funnel shows the
+ *  results our campaigns have reported there, or says that none have yet. */
 function DistrictRow({ d, rank, pick, flags, field, onOpen }: { d: TbDistrict; rank: number; pick: TbPriorityPick | null; flags: string[]; field: FieldStats | null; onOpen: () => void }) {
   const [open, setOpen] = useState<'' | 'why' | 'funnel'>('');
-  const t = field?.totals || sampleCascade(d);
   const flip = (k: 'why' | 'funnel') => setOpen(open === k ? '' : k);
   return (
     <li className="py-4 flex gap-3">
@@ -892,12 +878,18 @@ function DistrictRow({ d, rank, pick, flags, field, onOpen }: { d: TbDistrict; r
         {open === 'why' && pick && <div className="mt-2 rounded-xl bg-gray-50 p-3.5"><Factors pick={pick} /><Towns pick={pick} /></div>}
         {open === 'funnel' && (
           <div className="mt-2 -ml-9 rounded-xl bg-gray-50 p-3">
-            <div className="flex items-start justify-between gap-2 mb-2 text-xs text-gray-600">
-              <span>{field ? `${field.campaigns.length} campaign${field.campaigns.length === 1 ? '' : 's'} · daily reports ${spanWords(field)} · ${field.open} open task${field.open === 1 ? '' : 's'}` : 'No campaign has reported here yet: these are sample figures, not data.'}</span>
-              {field ? <BasisTag b="reported" /> : <span className="shrink-0 rounded px-1.5 py-px text-[11px] font-medium bg-gray-200 text-gray-700">Sample</span>}
-            </div>
-            <Funnel t={t} />
-            <p className="text-xs text-gray-600 mt-2"><b>{oneIn(t.confirmed, t.screened)}</b> people screened had TB</p>
+            {field ? (
+              <>
+                <div className="flex items-start justify-between gap-2 mb-2 text-xs text-gray-600">
+                  <span>{field.campaigns.length} campaign{field.campaigns.length === 1 ? '' : 's'} · daily reports {spanWords(field)} · {field.open} open task{field.open === 1 ? '' : 's'}</span>
+                  <BasisTag b="reported" />
+                </div>
+                <Funnel t={field.totals} />
+                <p className="text-xs text-gray-600 mt-2"><b>{oneIn(field.totals.confirmed, field.totals.screened)}</b> people screened had TB</p>
+              </>
+            ) : (
+              <p className="text-sm text-gray-600">No campaign has reported here yet. <button type="button" onClick={onOpen} className="text-brand-700 hover:underline">Open {d.name}</button> to pick screening points and plan one; its daily reports build this funnel.</p>
+            )}
           </div>
         )}
       </div>

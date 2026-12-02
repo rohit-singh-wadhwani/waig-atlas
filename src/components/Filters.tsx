@@ -8,12 +8,11 @@ export type Filters = { range: Range; from: string; to: string; region: string; 
 export const defaultFilters: Filters = { range: 'all', from: '', to: '', region: '', country: '' };
 
 export function FilterBar({
-  value, onChange, countries, rangeLabel = 'all', children, ranges = ['7', '30', '90', 'all'], rangeNames,
+  value, onChange, countries, children, ranges = ['7', '30', '90', 'all'], rangeNames,
 }: {
   value: Filters;
   onChange: (f: Filters) => void;
   countries: Country[];
-  rangeLabel?: string;
   children?: React.ReactNode;
   ranges?: Range[];
   rangeNames?: Partial<Record<Range, string>>;

@@ -180,15 +180,6 @@ function emit() {
   listeners.forEach((f) => f());
 }
 
-export function resetDemo() {
-  try {
-    localStorage.removeItem(LS_KEY);
-  } catch {}
-  demoState = null;
-  demoLoading = null;
-  emit();
-}
-
 /* ---------- Public feeds (written by the scheduled jobs) ---------- */
 
 export type Feed<T> = { items: T[]; updated_at: string | null };

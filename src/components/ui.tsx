@@ -60,7 +60,7 @@ export function Segmented<T extends string>({ value, options, onChange, size = '
           type="button"
           onClick={() => onChange(o.value)}
           className={cx(
-            'rounded-lg transition-colors whitespace-nowrap',
+            'shrink-0 rounded-lg transition-colors whitespace-nowrap',
             size === 'sm' ? 'px-3 py-1 text-sm' : 'px-4 py-1.5 text-[15px]',
             value === o.value ? 'bg-white text-gray-900 shadow-sm font-medium' : 'text-gray-500 hover:text-gray-800'
           )}
@@ -166,7 +166,7 @@ export function Drawer({ open, onClose, title, subtitle, children, width = 720 }
   return createPortal(
     <div className="fixed inset-0 z-50 flex justify-end">
       <div className="absolute inset-0 bg-gray-900/20" onClick={onClose} />
-      <aside className="relative bg-gray-50 h-full overflow-y-auto shadow-2xl border-l border-gray-200 w-full" style={{ maxWidth: width }}>
+      <aside role="dialog" aria-modal="true" aria-label={typeof title === 'string' ? title : undefined} className="relative bg-gray-50 h-full overflow-y-auto shadow-2xl border-l border-gray-200 w-full" style={{ maxWidth: width }}>
         <div className="sticky top-0 z-10 bg-white border-b border-gray-200 px-6 py-4 flex items-start gap-4">
           <div className="min-w-0 flex-1">
             <h2 className="text-xl font-semibold text-gray-900 leading-snug">{title}</h2>
@@ -182,6 +182,12 @@ export function Drawer({ open, onClose, title, subtitle, children, width = 720 }
 }
 
 export function Modal({ open, onClose, title, children, footer }: { open: boolean; onClose: () => void; title: string; children: React.ReactNode; footer?: React.ReactNode }) {
+  useEffect(() => {
+    // capture phase, so a modal opened over a drawer closes on its own
+    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') { e.stopImmediatePropagation(); onClose(); } };
+    if (open) window.addEventListener('keydown', k, true);
+    return () => window.removeEventListener('keydown', k, true);
+  }, [open, onClose]);
   if (!open) return null;
   return createPortal(
     <div className="fixed inset-0 z-[60] flex items-center justify-center p-4">
