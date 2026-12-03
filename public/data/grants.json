@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T04:14:21.632Z",
+ "updated_at": "2026-12-03T04:50:44.266Z",
  "grants": [
   {
    "id": "f4a4ef7d5c8b0fd4",
@@ -2956,6 +2956,45 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-12-01T15:50:47.052952+00:00"
+  },
+  {
+   "id": "sc_ae613da6fa53a3d4",
+   "title": "Aspire Coronation Trust Foundation Grant Cycle 2027",
+   "funder": "Aspire Coronation Trust Foundation",
+   "summary": "Aspire Coronation Trust Foundation funds local and regional nonprofits and social enterprises addressing development challenges across the African continent. This grant cycle supports sustainable development initiatives that align with regional needs.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": "2026-12-18",
+   "open_date": null,
+   "eligibility": "NPO or Social Enterprise",
+   "requirements": "Must be a registered nonprofit or social enterprise operating in Africa.",
+   "countries": [
+    "NGA",
+    "GHA",
+    "KEN",
+    "ZAF",
+    "RWA",
+    "MOZ"
+   ],
+   "regions": [],
+   "themes": [],
+   "url": "https://opportunitydesk.org/2026/12/02/aspire-coronation-trust-foundation-grant-cycle-2027/",
+   "source_id": "scout-feed-oppdesk",
+   "source_name": "Opportunity Desk: grants (feed)",
+   "fetched_at": "2026-12-03T04:47:48.558+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": "Deadline: December 18, 2026",
+   "sector": "Cross-cutting (Sustainable Development / Social Impact)",
+   "fit": null,
+   "eligible_as": null,
+   "geography": "Africa",
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-03T04:47:48.558+00:00"
   }
  ]
 }
