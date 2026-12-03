@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T09:00:20.979Z",
+ "updated_at": "2026-12-03T11:44:32.115Z",
  "insights": [
   {
    "id": "bf668bbbc1e5906f",
@@ -32,6 +32,124 @@
    "diseases": [
     "Tuberculosis"
    ]
+  },
+  {
+   "id": "27f5ded4bc1bd4dc",
+   "title": "SUPPLY, INSTALLATION, IMPLEMENTATION & COMMISSIONING OF A COMPREHENSIVE NATIONAL LABORATORY INFORMATION MANAGEMENT SYSYEM(NLIMS) FOR KENYA NATIONAL PUBLIC HEALTH INSTITUTE",
+   "summary": "Kenya is procuring a comprehensive national laboratory information management system to strengthen public health infrastructure.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485104",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "KEN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "c976aa001ab5def7",
+   "title": "Engage a Technical Assistance to structure payment mechanism and develop SOPs",
+   "summary": "Lesotho has awarded a contract for technical assistance to structure payment mechanisms and standard operating procedures for nutrition and health.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485241",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "LSO"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "9d43c30110ae21ad",
+   "title": "Consultant for strengthening the legal framework on zoonotic diseases in wildlife and transboundary control of poaching and Illegal wildlife trafficking",
+   "summary": "Central Asia is seeking a consultant to strengthen legal frameworks for zoonotic diseases and wildlife trade control under a One Health initiative.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485085",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "6a62c177a4ca0154",
+   "title": "Acquisition et installation de fournitures GeneXpert pour la rehabilitation de sept (7) laboratoires dans le Nord",
+   "summary": "Haiti is acquiring GeneXpert supplies to rehabilitate seven regional laboratories to improve diagnostic capacity.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485269",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "HTI"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "620fcf7ca822ad42",
+   "title": "Acquisition et installation de fournitures GeneXpert pour la rehabilitation de sept (7) laboratoires dans le Nord",
+   "summary": "Haiti is acquiring GeneXpert supplies for laboratory rehabilitation in the northern region.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485278",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "HTI"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "d9b384884d2ab50c",
+   "title": "Acquisition et installation de fournitures GeneXpert pour la rehabilitation de sept (7) laboratoires dans le Nord",
+   "summary": "Haiti is acquiring GeneXpert supplies for laboratory rehabilitation in the northern region.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485270",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "HTI"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "29fb580396cc11da",
+   "title": "Acquisition et installation de fournitures GeneXpert pour la rehabilitation de sept (7) laboratoires dans le Nord",
+   "summary": "Haiti is acquiring GeneXpert supplies for laboratory rehabilitation in the northern region.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485267",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "HTI"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "88294cab72e4b3a6",
+   "title": "Georgia: Enhancing Early Warning Systems by using Genomic Surveillance and One Health Approach",
+   "summary": "Georgia is initiating a procurement notice to enhance early warning systems using genomic surveillance and a One Health approach.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484755",
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "GEO"
+   ],
+   "diseases": []
   },
   {
    "id": "bddbf3be1cd649b3",
