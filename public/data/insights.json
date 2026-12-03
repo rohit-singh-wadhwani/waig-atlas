@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:52:01.379Z",
+ "updated_at": "2026-12-03T05:38:37.862Z",
  "insights": [
   {
    "id": "bf668bbbc1e5906f",
@@ -2651,6 +2651,21 @@
    ]
   },
   {
+   "id": "e24b374372d18401",
+   "title": "A parsimonious machine-learning model using routine laboratory data to differentiate nontuberculous mycobacterial disease from tuberculosis: Development and independent external validation.",
+   "summary": "Researchers developed and validated a machine-learning model using routine lab data to differentiate nontuberculous mycobacterial disease from tuberculosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42987574/",
+   "published_at": "2026-11-05T23:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis",
+    "nontuberculous mycobacterial disease"
+   ]
+  },
+  {
    "id": "8399f55b4ac5c466",
    "title": "Two new Ebola vaccines to join DR Congo clinical trial",
    "summary": "Two candidate vaccines are being added to clinical trials in the Democratic Republic of the Congo to combat an active Ebola outbreak.",
@@ -2942,6 +2957,24 @@
    ]
   },
   {
+   "id": "995a91120983d334",
+   "title": "Clinical Plasmodium falciparum and Plasmodium vivax Infections in the Ethiopian Highlands Were Uncommonly Associated with Recent Travel.",
+   "summary": "A study in the Ethiopian highlands found that clinical Plasmodium falciparum and vivax infections were uncommonly associated with recent travel.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42956399/",
+   "published_at": "2026-10-29T23:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "ETH"
+   ],
+   "diseases": [
+    "malaria",
+    "Plasmodium falciparum",
+    "Plasmodium vivax"
+   ]
+  },
+  {
    "id": "12ce55a57cdba3dc",
    "title": "DR Congo: WHO urges sustained efforts as Ebola cases top 10,000",
    "summary": "WHO urges continued containment efforts in the Democratic Republic of the Congo as Ebola cases exceed 10,000.",
@@ -2955,6 +2988,39 @@
    ],
    "diseases": [
     "Ebola"
+   ]
+  },
+  {
+   "id": "5e481e047024cf09",
+   "title": "Epidemiology of Urban Malaria in the Greater Accra Region of Ghana: Predictors and Effect Modification across a Transmission Season.",
+   "summary": "This study analyzes the epidemiology, predictors, and effect modification of urban malaria across a transmission season in the Greater Accra Region of Ghana.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42945548/",
+   "published_at": "2026-10-27T23:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "GHA"
+   ],
+   "diseases": [
+    "malaria"
+   ]
+  },
+  {
+   "id": "acf3b45b948cb4ee",
+   "title": "Increasing Frequency of Blackwater Fever in Ugandan Children Hospitalized with Severe Malaria, 2008-2025.",
+   "summary": "Hospital data from Uganda show an increasing frequency of blackwater fever among children admitted with severe malaria between 2008 and 2025.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42945547/",
+   "published_at": "2026-10-27T23:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "UGA"
+   ],
+   "diseases": [
+    "malaria",
+    "blackwater fever"
    ]
   },
   {
