@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "health",
+   "at": "2026-12-04T02:56:54.332Z",
+   "ok": true,
+   "message": "6 indicators"
+  },
+  {
    "job": "grants",
    "at": "2026-12-03T16:06:06.911Z",
    "ok": true,
@@ -353,12 +359,6 @@
    "at": "2026-11-29T03:34:08.506Z",
    "ok": true,
    "message": "0 new opportunities written up (0 rated High/Medium) from 3 candidates (0 queued for the next run) · Gemini 1/12 calls ok (last error: Gemini gemini-3.8-flash 503)"
-  },
-  {
-   "job": "grants",
-   "at": "2026-11-29T02:36:02.309Z",
-   "ok": true,
-   "message": "0 new calls added (8 candidates), 91 tracked · Gemini 2/2 calls ok"
   }
  ]
 }
