@@ -1,68 +1,6 @@
 {
- "updated_at": "2026-12-04T13:37:16.669Z",
+ "updated_at": "2026-12-04T21:38:56.409Z",
  "grants": [
-  {
-   "id": "23a60602601cc13f",
-   "title": "Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21)",
-   "funder": "Centers for Disease Control and Prevention",
-   "summary": "Provides exploratory and developmental grant support for research related to the World Trade Center Health Program. For eligible domestic and foreign research institutions.",
-   "amount_text": null,
-   "amount_usd": null,
-   "deadline": "2026-12-08",
-   "open_date": "2026-05-08",
-   "eligibility": "Higher education institutions, non-profits, for-profit organizations, and foreign entities.",
-   "requirements": "Research projects focusing on health conditions associated with World Trade Center exposures.",
-   "countries": [
-    "GLOBAL"
-   ],
-   "regions": [],
-   "themes": [
-    "health",
-    "research"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/360753",
-   "source_id": "grantsgov-global-health",
-   "source_name": "Grants.gov: global health",
-   "fetched_at": "2026-12-04T13:37:16.669Z",
-   "score": null,
-   "strengths": [],
-   "weaknesses": [],
-   "score_reason": null,
-   "fit": null,
-   "eligible_as": null,
-   "notes": null
-  },
-  {
-   "id": "903db1fc98871fec",
-   "title": "Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems",
-   "funder": "Centers for Disease Control and Prevention",
-   "summary": "Supports initiatives to strengthen public health infrastructure, workforce capacity, and data systems. For public health agencies and eligible partners.",
-   "amount_text": null,
-   "amount_usd": null,
-   "deadline": null,
-   "open_date": "2026-11-16",
-   "eligibility": "State, local, and territorial public health agencies and designated non-profits.",
-   "requirements": "Enhancing public health data systems and workforce capabilities.",
-   "countries": [
-    "USA"
-   ],
-   "regions": [],
-   "themes": [
-    "public health",
-    "data systems"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/364270",
-   "source_id": "grantsgov-global-health",
-   "source_name": "Grants.gov: global health",
-   "fetched_at": "2026-12-04T13:37:16.669Z",
-   "score": null,
-   "strengths": [],
-   "weaknesses": [],
-   "score_reason": null,
-   "fit": null,
-   "eligible_as": null,
-   "notes": null
-  },
   {
    "id": "f4a4ef7d5c8b0fd4",
    "title": "Science of Learning and Augmented Intelligence (SL)",
@@ -3183,6 +3121,80 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-11-07T21:06:34.547621+00:00"
+  },
+  {
+   "id": "23a60602601cc13f",
+   "title": "Exploratory/Developmental Grants Related to the World Trade Center Health Program (R21)",
+   "funder": "Centers for Disease Control and Prevention",
+   "summary": "Provides exploratory and developmental grant support for research related to the World Trade Center Health Program. For eligible domestic and foreign research institutions.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": "2026-12-08",
+   "open_date": "2026-05-08",
+   "eligibility": "Higher education institutions, non-profits, for-profit organizations, and foreign entities.",
+   "requirements": "Research projects focusing on health conditions associated with World Trade Center exposures.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [
+    "health",
+    "research"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/360753",
+   "source_id": "grantsgov-global-health",
+   "source_name": "Grants.gov: global health",
+   "fetched_at": "2026-12-04T13:37:16.669+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": null,
+   "sector": null,
+   "fit": null,
+   "eligible_as": null,
+   "geography": null,
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-04T13:37:59.736149+00:00"
+  },
+  {
+   "id": "903db1fc98871fec",
+   "title": "Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems",
+   "funder": "Centers for Disease Control and Prevention",
+   "summary": "Supports initiatives to strengthen public health infrastructure, workforce capacity, and data systems. For public health agencies and eligible partners.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": null,
+   "open_date": "2026-11-16",
+   "eligibility": "State, local, and territorial public health agencies and designated non-profits.",
+   "requirements": "Enhancing public health data systems and workforce capabilities.",
+   "countries": [
+    "USA"
+   ],
+   "regions": [],
+   "themes": [
+    "public health",
+    "data systems"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/364270",
+   "source_id": "grantsgov-global-health",
+   "source_name": "Grants.gov: global health",
+   "fetched_at": "2026-12-04T13:37:16.669+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": null,
+   "sector": null,
+   "fit": null,
+   "eligible_as": null,
+   "geography": null,
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-04T13:37:59.736149+00:00"
   }
  ]
 }
