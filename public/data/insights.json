@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-03T14:43:49.601Z",
+ "updated_at": "2026-12-04T08:45:40.895Z",
  "insights": [
+  {
+   "id": "e3b1a50a58ec66f2",
+   "title": "A coherently tunable surface plasmon resonance biosensor for intraerythrocytic malaria stage detection.",
+   "summary": "This study presents a tunable surface plasmon resonance biosensor designed for detecting intraerythrocytic malaria stages.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43130675/",
+   "published_at": "2026-12-03T17:38:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "malaria"
+   ]
+  },
+  {
+   "id": "78d6ac82af0aa979",
+   "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+   "summary": "WHO reports an increasing global public health threat from arboviral diseases like dengue, chikungunya, and Zika due to expanded vector distribution and climate factors.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+   "published_at": "2026-12-03T16:03:26.000Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [],
+   "diseases": [
+    "dengue",
+    "chikungunya",
+    "Zika"
+   ]
+  },
   {
    "id": "bf668bbbc1e5906f",
    "title": "Are we prepared for the next pandemic?",
@@ -3201,6 +3231,22 @@
    "diseases": []
   },
   {
+   "id": "10ba3f9347e35410",
+   "title": "BCG at 100: The Paradox of an Indispensable Vaccine.",
+   "summary": "A review article discusses the history, impact, and paradoxes of the BCG vaccine against tuberculosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42911367/",
+   "published_at": "2026-10-23T18:31:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
    "id": "f54259092221ffad",
    "title": "Lassa fever prediction using data from Nigeria's national surveillance registry.",
    "summary": "Computational study utilizing national surveillance registry data for Lassa fever prediction in Nigeria.",
@@ -3358,6 +3404,20 @@
    ]
   },
   {
+   "id": "3e569633859bb3a0",
+   "title": "Persistent Brain Tuberculomas after Standard Antituberculous Therapy: A Systematic Review of Radiological Persistence, Treatment Duration, and Clinical Outcomes.",
+   "summary": "A systematic review examines radiological persistence, treatment duration, and clinical outcomes of persistent brain tuberculomas after standard therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42880238/",
+   "published_at": "2026-10-15T23:30:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
    "id": "44e8abd0ef85f5a3",
    "title": "Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia",
    "summary": "Saudi Arabia reported eight sporadic MERS-CoV cases, including one death, associated primarily with zoonotic spillover from dromedary camels.",
@@ -3436,6 +3496,55 @@
     "PSE"
    ],
    "diseases": []
+  },
+  {
+   "id": "7eea6b144432413b",
+   "title": "Computed Tomographic Features Associated with Pulmonary Melioidosis versus Pulmonary Tuberculosis in Diabetic Patients: A Retrospective Comparative Cohort Study.",
+   "summary": "A comparative cohort study analyzes computed tomographic features to differentiate pulmonary melioidosis from pulmonary tuberculosis in diabetic patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42869005/",
+   "published_at": "2026-10-13T23:36:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "tuberculosis",
+    "melioidosis"
+   ]
+  },
+  {
+   "id": "fc727382d51bd62b",
+   "title": "Case of Bundibugyo Virus Disease in Goma, Democratic Republic of the Congo with Lack of Transmission to Breastfeeding Infant.",
+   "summary": "A case report documents a Bundibugyo virus disease patient in Goma, Democratic Republic of the Congo, noting no transmission to the breastfeeding infant.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42869002/",
+   "published_at": "2026-10-13T23:36:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Bundibugyo virus"
+   ]
+  },
+  {
+   "id": "5d062e6f856dedb3",
+   "title": "Outcomes in Patients with Tuberculous Meningitis: A Prospective Cohort Study in North India.",
+   "summary": "A prospective cohort study evaluates clinical outcomes in patients with tuberculous meningitis in North India.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42869000/",
+   "published_at": "2026-10-13T23:36:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
   },
   {
    "id": "bf88b22aac0ce6b9",
@@ -3952,18 +4061,6 @@
    "summary": "BMC pediatrics. Chen T, Guo X, Tang W",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42963743/",
    "published_at": "2026-08-10T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
-   "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "92a2821601dfc7bf",
-   "title": "Enablers and barriers to stool sample collection for TB diagnosis: insights from caregivers and adult patients in three high TB/HIV burden countries in Sub-Saharan Africa (Eswatini, Mozambique, and Uganda).",
-   "summary": "BMC infectious diseases. Lima AV, Kikoyo JN, Nkala B",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42983342/",
-   "published_at": "2026-08-06T00:00:00.000Z",
    "source_id": "pubmed-cough-acoustics",
    "source_name": "PubMed: cough acoustics",
    "kind": "research",
