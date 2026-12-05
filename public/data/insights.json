@@ -1,6 +1,34 @@
 {
- "updated_at": "2026-12-04T18:08:24.913Z",
+ "updated_at": "2026-12-05T01:04:39.320Z",
  "insights": [
+  {
+   "id": "473a85d04346108d",
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "summary": "An ongoing Ebola outbreak caused by the Bundibugyo virus in the Democratic Republic of the Congo has resulted in over 12,500 confirmed cases. High transmission persists amid insecurity, resource constraints, and operational challenges in contact tracing.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+   "published_at": "2026-12-04T20:00:00.000Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "233c8911064499fc",
+   "title": "The Use of Novel Disease Surveillance Tools for a Mass Gathering-Population Health Risk Assessment.",
+   "summary": "This study discusses the application of novel disease surveillance tools to conduct population health risk assessments during mass gatherings. Such tools can inform response strategies and surveillance methodologies for public health programs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138502/",
+   "published_at": "2026-12-04T17:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": []
+  },
   {
    "id": "35cb4c5723135ab6",
    "title": "Gaza: Suspected meningitis cases quadruple",
