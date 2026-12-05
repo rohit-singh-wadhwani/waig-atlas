@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:04:39.320Z",
+ "updated_at": "2026-12-05T12:13:30.326Z",
  "insights": [
   {
    "id": "473a85d04346108d",
@@ -60,6 +60,132 @@
    "diseases": [
     "cholera"
    ]
+  },
+  {
+   "id": "003bb7c0c53d595d",
+   "title": "Acquisition d'équipements médicaux (lits d'hospitalisation, matelas, banquette, table d'examen, table d'accouchement...) au profit des formations sanitaires de la commune de Yako dans la région du Nord",
+   "summary": "Contract award for medical equipment acquisition for health facilities in Yako, Burkina Faso, as part of a Sahel recovery project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485637",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "BFA"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "3a68cfece7ee0d6a",
+   "title": "Adquisición de equipos de monitoreo esenciales para Proyectos",
+   "summary": "Procurement for essential monitoring equipment under the Improving Health Care in El Salvador Project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485723",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SLV"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "bad3ca0b5532a6a8",
+   "title": "ADQUISICIÓN DE EQUIPO INFORMÁTICO PARA EL FORTALECIMIENTO DEL PROCESO DE CERTIFICACIÓN DE ESTABLECIMIENTOS DE SALUD BAJO EL MODELO DE MATERNIDADES NACER CON CARIÑO",
+   "summary": "Procurement of IT equipment to strengthen health establishment certification for maternal care in El Salvador.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485670",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SLV"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "afccb9c2acdf3fbe",
+   "title": "ADQUISICIÓN DE EQUIPO INFORMÁTICO PARA EL FORTALECIMIENTO DEL PROCESO DE CERTIFICACIÓN DE ESTABLECIMIENTOS DE SALUD BAJO EL MODELO DE MATERNIDADES NACER CON CARIÑO",
+   "summary": "Procurement of IT equipment to strengthen health establishment certification for maternal care in El Salvador.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485669",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SLV"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "db11a7a585570054",
+   "title": "ADQUISICIÓN DE EQUIPO INFORMÁTICO PARA EL FORTALECIMIENTO DEL PROCESO DE CERTIFICACIÓN DE ESTABLECIMIENTOS DE SALUD BAJO EL MODELO DE MATERNIDADES NACER CON CARIÑO",
+   "summary": "Procurement of IT equipment to support maternal health facility certification processes in El Salvador.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485671",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SLV"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "84a43cf46027acac",
+   "title": "Consulting services for informing citizens on access to healthcare services and changes in the healthcare system",
+   "summary": "Consulting services to inform citizens on healthcare access and system changes in Moldova.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485568",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "MDA"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "d2e1ea4023d3d836",
+   "title": "Procurement for CPMU Team Leader",
+   "summary": "Request for expression of interest for a CPMU Team Leader for a pandemic preparedness and surveillance project in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485764",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "a91d5b509486bfab",
+   "title": "Procurement and Installation of 6 numbers Ultra Scan Machines to 6 General Hospitals in FCT",
+   "summary": "Procurement and installation of ultra-scan machines for general hospitals in Nigeria's Federal Capital Territory.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485631",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "NGA"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "6ae6fc1adb1539f6",
+   "title": "Training  Services in refrigeration systems - Nampula",
+   "summary": "Training services in refrigeration systems in Nampula, relevant for cold chain and vaccine storage management.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485581",
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "MOZ"
+   ],
+   "diseases": []
   },
   {
    "id": "e3b1a50a58ec66f2",
@@ -298,6 +424,20 @@
    "diseases": [
     "diphtheria",
     "rabies"
+   ]
+  },
+  {
+   "id": "06ebb510e6dcfa56",
+   "title": "Evidence for recombination in dengue virus genomes.",
+   "summary": "This study uses molecular phylogenetics to analyze evidence of recombination in dengue virus genomes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43113022/",
+   "published_at": "2026-11-30T23:31:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
    ]
   },
   {
