@@ -1,6 +1,32 @@
 {
- "updated_at": "2026-12-06T02:26:30.002Z",
+ "updated_at": "2026-12-06T12:10:55.011Z",
  "insights": [
+  {
+   "id": "6913e167e796c057",
+   "title": "Acquisition de fournitures d’équipements pour Espaces Surs dans les régions cibles",
+   "summary": "A procurement notice was issued for equipment supplies for safe spaces in Western and Central Africa.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485830",
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "6ea1d39f7678161c",
+   "title": "Sélection d'un cabinet pour la réalisation du diagnostic national des infrastructures et compétences numériques du système de santé Zone N°1",
+   "summary": "Senegal seeks a consulting firm to conduct a national diagnostic of health system infrastructure and digital skills.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485823",
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SEN"
+   ],
+   "diseases": []
+  },
   {
    "id": "473a85d04346108d",
    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
