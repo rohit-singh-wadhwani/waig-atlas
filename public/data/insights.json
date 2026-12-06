@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-06T12:10:55.011Z",
+ "updated_at": "2026-12-06T20:42:12.910Z",
  "insights": [
+  {
+   "id": "4f1e19de2705e531",
+   "title": "The biggest challenge to the Ebola response in Democratic Republic of the Congo isn’t just the virus",
+   "summary": "Insecurity and community attacks in the Democratic Republic of the Congo are severely hindering the Ebola response and limiting healthcare access.",
+   "url": "https://www.youtube.com/shorts/hu3hl6Szg_k",
+   "published_at": "2026-12-06T15:58:07.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "0921ca5d1d13d8c4",
+   "title": "Deadly fighting derails Ebola response in DR Congo",
+   "summary": "Armed attacks and escalating violence in eastern DR Congo have resulted in aid worker fatalities and disrupted the ongoing Ebola outbreak response.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+   "published_at": "2026-12-06T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "681f6300548988e1",
+   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+   "summary": "Indonesia's Ministry of Health reported an increase in HIV treatment coverage from 45% in late 2023 to 66% by October 2026.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+   "published_at": "2026-12-05T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": [
+    "HIV"
+   ]
+  },
   {
    "id": "6913e167e796c057",
    "title": "Acquisition de fournitures d’équipements pour Espaces Surs dans les régions cibles",
