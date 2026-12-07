@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-07T02:40:16.905Z",
+ "updated_at": "2026-12-07T13:47:33.336Z",
  "insights": [
+  {
+   "id": "f8dcc2944fca72b3",
+   "title": "LIVE from #Nigeria: Dr Tedros' remarks at the 5th Ministerial Conference on #AntimicrobialResistance",
+   "summary": "WHO Director-General Dr. Tedros addressed the 5th Ministerial Conference on Antimicrobial Resistance in Nigeria. The remarks highlight regional and global policy priorities for tackling drug-resistant infections.",
+   "url": "https://www.youtube.com/watch?v=la52075_F8E",
+   "published_at": "2026-12-07T11:05:18.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "news",
+   "countries": [
+    "NGA"
+   ],
+   "diseases": [
+    "Antimicrobial Resistance"
+   ]
+  },
   {
    "id": "4f1e19de2705e531",
    "title": "The biggest challenge to the Ebola response in Democratic Republic of the Congo isn’t just the virus",
@@ -31,6 +47,24 @@
    ],
    "diseases": [
     "Ebola"
+   ]
+  },
+  {
+   "id": "a9633d3ba22e0e82",
+   "title": "Engagement of a Radio Broadcasting Service Provider for the National Airing of 60-Second Public Health Audio Jingles on Ebola Virus Disease (EVD), Cholera, Antimicrobial Resistance (AMR), Mpox, Lassa Fever and Diphtheria for 11 Weeks (Two Daily Broadcasts",
+   "summary": "Nigeria awarded a contract for national radio broadcasting of public health audio jingles covering multiple diseases including antimicrobial resistance, cholera, and Lassa fever. This relates to public health awareness campaigns.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485869",
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "NGA"
+   ],
+   "diseases": [
+    "Ebola",
+    "Cholera",
+    "Antimicrobial Resistance"
    ]
   },
   {
@@ -3391,6 +3425,18 @@
    "diseases": [
     "tuberculosis"
    ]
+  },
+  {
+   "id": "491c949e7e0b91bd",
+   "title": "Prompt engineering for epidemiological surveillance: A step toward wider access to public health data analysis through natural language processing.",
+   "summary": "This research explores prompt engineering for epidemiological surveillance to improve access to public health data analysis using natural language processing. It directly aligns with AI methodologies for health programs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42966055/",
+   "published_at": "2026-10-31T23:53:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": []
   },
   {
    "id": "995a91120983d334",

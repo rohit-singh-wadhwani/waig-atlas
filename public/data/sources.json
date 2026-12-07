@@ -122,7 +122,7 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:13.187Z",
+  "last_run": "2026-12-07T13:46:47.515Z",
   "last_status": "ok",
   "last_message": "1 recent items, 0 new",
   "item_count": 1
@@ -138,7 +138,7 @@
   "kind": "outbreak",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:39:35.214Z",
+  "last_run": "2026-12-07T13:46:49.813Z",
   "last_status": "ok",
   "last_message": "18 recent items, 0 new",
   "item_count": 18
@@ -154,7 +154,7 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:09.540Z",
+  "last_run": "2026-12-07T13:46:43.943Z",
   "last_status": "ok",
   "last_message": "30 recent items, 0 new",
   "item_count": 30
@@ -170,9 +170,9 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:16.589Z",
+  "last_run": "2026-12-07T13:47:26.493Z",
   "last_status": "ok",
-  "last_message": "25 recent items, 0 new",
+  "last_message": "25 recent items, 1 new",
   "item_count": 25
  },
  {
@@ -186,9 +186,9 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:11.860Z",
+  "last_run": "2026-12-07T13:46:46.499Z",
   "last_status": "ok",
-  "last_message": "20 recent items, 0 new",
+  "last_message": "20 recent items, 1 new",
   "item_count": 20
  },
  {
@@ -202,9 +202,9 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:13.674Z",
+  "last_run": "2026-12-07T13:46:48.312Z",
   "last_status": "ok",
-  "last_message": "15 recent items, 0 new",
+  "last_message": "15 recent items, 1 new",
   "item_count": 15
  },
  {
@@ -218,7 +218,7 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:12.719Z",
+  "last_run": "2026-12-07T13:47:23.869Z",
   "last_status": "error",
   "last_message": "Gemini failed: no model available",
   "item_count": 0
@@ -234,7 +234,7 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:08.444Z",
+  "last_run": "2026-12-07T13:47:23.160Z",
   "last_status": "error",
   "last_message": "Gemini model gemini-2.5-flash-lite not available",
   "item_count": 0
@@ -346,9 +346,9 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-07T02:40:14.253Z",
+  "last_run": "2026-12-07T13:46:49.091Z",
   "last_status": "ok",
-  "last_message": "40 recent items, 0 new",
+  "last_message": "40 recent items, 3 new",
   "item_count": 40
  },
  {
