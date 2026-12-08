@@ -1,6 +1,78 @@
 {
- "updated_at": "2026-12-08T04:29:00.962Z",
+ "updated_at": "2026-12-08T18:45:03.409Z",
  "insights": [
+  {
+   "id": "be4cf7bb0c675d71",
+   "title": "Struggling to stay safe in Gaza",
+   "summary": "Winter conditions and flooding in Gaza are increasing the risk of waterborne and infectious diseases among displaced populations.",
+   "url": "https://www.youtube.com/shorts/M4Ewj-W0V24",
+   "published_at": "2026-12-08T14:02:11.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [
+    "PSE"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "2d835844f8a3a611",
+   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+   "summary": "Armed violence in the Democratic Republic of the Congo is severely disrupting healthcare operations and Ebola outbreak containment efforts.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+   "published_at": "2026-12-08T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "outbreak",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "97e0d1fd83e95973",
+   "title": "Artificial Intelligence-Assisted Mobile Chest Radiography for Tuberculosis Screening in Low-Burden Settings.",
+   "summary": "Research evaluates the use of artificial intelligence-assisted mobile chest radiography for tuberculosis screening in low-burden settings.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43152627/",
+   "published_at": "2026-12-08T11:32:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "00ae2b0a84913a60",
+   "title": "Computational Simulations Suggest That Q40R Attenuates SQ109-Induced Conformational Restriction of MmpL3 Through Allosteric Remodeling.",
+   "summary": "Computational simulations explore how the Q40R mutation affects SQ109-induced conformational restriction of MmpL3, providing insights for drug discovery against tuberculosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149520/",
+   "published_at": "2026-12-07T23:31:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "f59febcc0b76d7de",
+   "title": "Integrating Artificial Intelligence to Predict Dengue Virus Envelope Gene Evolution for Next-Generation Vaccines.",
+   "summary": "A study integrates artificial intelligence to predict dengue virus envelope gene evolution to support the development of next-generation vaccines.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148859/",
+   "published_at": "2026-12-07T23:31:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
+  },
   {
    "id": "d45a7b085577a2f7",
    "title": "Mtb-MTAP: A Multitask Learning Framework for Predicting Minimum Inhibitory Concentration and Target-Specific Activity of Compounds against Mycobacterium tuberculosis.",
@@ -310,6 +382,38 @@
    "diseases": []
   },
   {
+   "id": "4f8b659af7000b29",
+   "title": "Evidence of Plasmodium vivax Infection in Urban (Douala and Yaoundé) and Rural (Manoka Island) Areas of Equatorial Cameroon.",
+   "summary": "A study detecting Plasmodium vivax infection across urban and rural sites in Cameroon.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131573/",
+   "published_at": "2026-12-03T23:30:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "CMR"
+   ],
+   "diseases": [
+    "malaria"
+   ]
+  },
+  {
+   "id": "59cfcef34f883dbe",
+   "title": "Spatiotemporal Variation in Dengue Incidence in Belo Horizonte, Brazil: Implications for Planning Vector Intervention Trials.",
+   "summary": "Research analyzing the spatiotemporal variation of dengue incidence in Belo Horizonte to help plan vector interventions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131571/",
+   "published_at": "2026-12-03T23:30:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "BRA"
+   ],
+   "diseases": [
+    "dengue"
+   ]
+  },
+  {
    "id": "e3b1a50a58ec66f2",
    "title": "A coherently tunable surface plasmon resonance biosensor for intraerythrocytic malaria stage detection.",
    "summary": "This study presents a tunable surface plasmon resonance biosensor designed for detecting intraerythrocytic malaria stages.",
@@ -352,6 +456,20 @@
     "MWI"
    ],
    "diseases": []
+  },
+  {
+   "id": "4fe7220e363e68a9",
+   "title": "Integrated Eco-Efficiency of Residential Cooling in Dengue-Prone Climates.",
+   "summary": "An environmental study examining residential cooling efficiency in climates prone to dengue transmission.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43125006/",
+   "published_at": "2026-12-02T20:22:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
   },
   {
    "id": "bf668bbbc1e5906f",
