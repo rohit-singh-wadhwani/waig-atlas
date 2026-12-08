@@ -1,6 +1,44 @@
 {
- "updated_at": "2026-12-08T03:10:38.344Z",
+ "updated_at": "2026-12-08T13:40:17.295Z",
  "grants": [
+  {
+   "id": "e625de64c806c729",
+   "title": "Addressing Determinants of Health Disparities Among Rural Populations (R01)",
+   "funder": "National Institutes of Health",
+   "summary": "Funds research projects addressing health disparities in rural populations. Designed for academic institutions, research organizations, and eligible entities globally or in the US depending on specific FOA details.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": null,
+   "open_date": "2025-05-27",
+   "eligibility": [
+    "Higher education institutions",
+    "Non-profits and research organizations"
+   ],
+   "requirements": [
+    "Research project addressing rural health disparities",
+    "Clinical trial optional"
+   ],
+   "countries": [
+    "USA"
+   ],
+   "regions": [],
+   "themes": [
+    "Health disparities",
+    "Public health",
+    "Rural health"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/359138",
+   "source_id": "grantsgov-global-health",
+   "source_name": "Grants.gov: global health",
+   "fetched_at": "2026-12-08T13:40:17.295Z",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "fit": null,
+   "eligible_as": null,
+   "notes": null
+  },
   {
    "id": "f4a4ef7d5c8b0fd4",
    "title": "Science of Learning and Augmented Intelligence (SL)",
@@ -3229,6 +3267,74 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-11-07T21:06:34.547621+00:00"
+  },
+  {
+   "id": "sc_d3f145791ddf2ea7",
+   "title": "Nano and advanced technologies for developing Diagnostic tools to improve the detection and the clinical management of non-communicable diseases",
+   "funder": "ERA4Health",
+   "summary": "This European Partnership call under Horizon Europe funds international research consortia developing advanced diagnostic tools for non-communicable diseases, cardiovascular health, and nanomedicine. It is relevant for funding collaborative R&D in healthcare diagnostics, though focused on European-led consortia.",
+   "amount_text": "Up to €3.2M",
+   "amount_usd": 3500000,
+   "deadline": null,
+   "open_date": null,
+   "eligibility": "Consortium Partner",
+   "requirements": "Must form a transnational research consortium involving eligible funding agencies from participating countries.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [],
+   "url": "https://www.nwo.nl/en/calls/nano-and-advanced-technologies-for-developing-diagnostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases",
+   "source_id": "scout-page-nwo",
+   "source_name": "NWO (Dutch Research Council) calls",
+   "fetched_at": "2026-12-08T13:38:44.455+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": "In preparation",
+   "sector": "Healthcare (Diagnostics)",
+   "fit": null,
+   "eligible_as": null,
+   "geography": "Europe and international partner countries",
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-08T13:38:44.455+00:00"
+  },
+  {
+   "id": "sc_5e9ea8a24454bae9",
+   "title": "Banyan Software Launches $2 Million Propulsion Prize To Find The Nonprofits Using AI To Do 10x More Good",
+   "funder": "Banyan Software",
+   "summary": "The Banyan Propulsion Prize is a $2 million global competition awarding five nonprofits $400,000 each in unrestricted funding for using artificial intelligence to achieve massive scaling. It directly supports organizations deploying AI for social good.",
+   "amount_text": "$400,000",
+   "amount_usd": 400000,
+   "deadline": null,
+   "open_date": null,
+   "eligibility": "NPO (via US 501(c)(3) or equivalent non-profit status)",
+   "requirements": "Must be a registered nonprofit organization utilizing AI for significant social impact.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [],
+   "url": "https://www.forbes.com/sites/afdhelaziz/2026/12/07/banyan-software-launches-2-million-propulsion-prize-to-find-the-nonprofits-using-ai-to-do-10x-more-good/",
+   "source_id": "scout-web-foundations",
+   "source_name": "Foundation & tech-philanthropy calls (free web search)",
+   "fetched_at": "2026-12-08T13:38:44.455+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": "Rolling",
+   "sector": "Cross-cutting (AI for Social Good)",
+   "fit": null,
+   "eligible_as": null,
+   "geography": "Global",
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-08T13:38:44.455+00:00"
   }
  ]
 }

@@ -1,6 +1,18 @@
 {
  "runs": [
   {
+   "job": "grants",
+   "at": "2026-12-08T13:41:00.390Z",
+   "ok": true,
+   "message": "1 new calls added (8 candidates), 104 tracked · Gemini 2/2 calls ok"
+  },
+  {
+   "job": "scout",
+   "at": "2026-12-08T13:40:11.315Z",
+   "ok": true,
+   "message": "2 new opportunities written up (2 rated High/Medium) from 2 candidates (0 queued for the next run) · Gemini 2/17 calls ok (last error: Gemini gemini-flash-lite-latest 503)"
+  },
+  {
    "job": "health",
    "at": "2026-12-08T11:22:29.816Z",
    "ok": true,
@@ -347,18 +359,6 @@
    "at": "2026-12-01T17:08:59.509Z",
    "ok": true,
    "message": "0 new insights (0 candidates), 265 kept · Gemini 0/6 calls ok (last error: Gemini gemini-3.1-flash-lite-preview (search) quota: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-)"
-  },
-  {
-   "job": "grants",
-   "at": "2026-12-01T15:50:47.188Z",
-   "ok": true,
-   "message": "1 new calls added (12 candidates), 96 tracked · Gemini 2/2 calls ok"
-  },
-  {
-   "job": "insights",
-   "at": "2026-12-01T14:30:02.850Z",
-   "ok": true,
-   "message": "4 new insights (26 candidates), 265 kept · Gemini 2/9 calls ok (last error: Gemini gemini-flash-lite-latest 503)"
   }
  ]
 }
