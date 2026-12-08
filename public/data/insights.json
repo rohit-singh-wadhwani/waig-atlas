@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-07T13:47:33.336Z",
+ "updated_at": "2026-12-08T04:29:00.962Z",
  "insights": [
+  {
+   "id": "d45a7b085577a2f7",
+   "title": "Mtb-MTAP: A Multitask Learning Framework for Predicting Minimum Inhibitory Concentration and Target-Specific Activity of Compounds against Mycobacterium tuberculosis.",
+   "summary": "Researchers developed Mtb-MTAP, a multitask learning framework for predicting minimum inhibitory concentration and target-specific activity of compounds against Mycobacterium tuberculosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146895/",
+   "published_at": "2026-12-07T11:42:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
   {
    "id": "f8dcc2944fca72b3",
    "title": "LIVE from #Nigeria: Dr Tedros' remarks at the 5th Ministerial Conference on #AntimicrobialResistance",
@@ -4385,18 +4399,6 @@
    "published_at": "2026-08-11T00:00:00.000Z",
    "source_id": "pubmed-ai-tb-malaria-dengue",
    "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "e0d80d478271bd5f",
-   "title": "Clinical characteristics and risk factors for poor prognosis of RSV lower respiratory tract infection: a two-center study.",
-   "summary": "BMC pediatrics. Chen T, Guo X, Tang W",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42963743/",
-   "published_at": "2026-08-10T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
    "kind": "research",
    "countries": [],
    "diseases": []
