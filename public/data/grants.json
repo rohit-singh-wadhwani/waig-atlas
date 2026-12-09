@@ -1,44 +1,6 @@
 {
- "updated_at": "2026-12-08T13:40:17.295Z",
+ "updated_at": "2026-12-09T00:18:45.414Z",
  "grants": [
-  {
-   "id": "e625de64c806c729",
-   "title": "Addressing Determinants of Health Disparities Among Rural Populations (R01)",
-   "funder": "National Institutes of Health",
-   "summary": "Funds research projects addressing health disparities in rural populations. Designed for academic institutions, research organizations, and eligible entities globally or in the US depending on specific FOA details.",
-   "amount_text": null,
-   "amount_usd": null,
-   "deadline": null,
-   "open_date": "2025-05-27",
-   "eligibility": [
-    "Higher education institutions",
-    "Non-profits and research organizations"
-   ],
-   "requirements": [
-    "Research project addressing rural health disparities",
-    "Clinical trial optional"
-   ],
-   "countries": [
-    "USA"
-   ],
-   "regions": [],
-   "themes": [
-    "Health disparities",
-    "Public health",
-    "Rural health"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/359138",
-   "source_id": "grantsgov-global-health",
-   "source_name": "Grants.gov: global health",
-   "fetched_at": "2026-12-08T13:40:17.295Z",
-   "score": null,
-   "strengths": [],
-   "weaknesses": [],
-   "score_reason": null,
-   "fit": null,
-   "eligible_as": null,
-   "notes": null
-  },
   {
    "id": "f4a4ef7d5c8b0fd4",
    "title": "Science of Learning and Augmented Intelligence (SL)",
@@ -3335,6 +3297,44 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-12-08T13:38:44.455+00:00"
+  },
+  {
+   "id": "e625de64c806c729",
+   "title": "Addressing Determinants of Health Disparities Among Rural Populations (R01)",
+   "funder": "National Institutes of Health",
+   "summary": "Funds research projects addressing health disparities in rural populations. Designed for academic institutions, research organizations, and eligible entities globally or in the US depending on specific FOA details.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": null,
+   "open_date": "2025-05-27",
+   "eligibility": "[\"Higher education institutions\",\"Non-profits and research organizations\"]",
+   "requirements": "[\"Research project addressing rural health disparities\",\"Clinical trial optional\"]",
+   "countries": [
+    "USA"
+   ],
+   "regions": [],
+   "themes": [
+    "Health disparities",
+    "Public health",
+    "Rural health"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/359138",
+   "source_id": "grantsgov-global-health",
+   "source_name": "Grants.gov: global health",
+   "fetched_at": "2026-12-08T13:40:17.295+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": null,
+   "sector": null,
+   "fit": null,
+   "eligible_as": null,
+   "geography": null,
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-08T13:41:00.232264+00:00"
   }
  ]
 }
