@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-09T05:57:59.598Z",
+ "updated_at": "2026-12-09T21:19:52.059Z",
  "insights": [
+  {
+   "id": "03220ff2c6c883b2",
+   "title": "LIVE: Dr Tedros briefing the UN Security Council on the ongoing Ebola outbreak in the DRC",
+   "summary": "The WHO Director-General briefed the UN Security Council regarding the ongoing Ebola outbreak in the DRC.",
+   "url": "https://www.youtube.com/watch?v=cpWOYqmi64E",
+   "published_at": "2026-12-09T16:02:20.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "0a4a9d47d802d6b9",
+   "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+   "summary": "WHO reports that global malaria efforts have saved millions of lives since 2000, though overall progress is now slowing down.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+   "published_at": "2026-12-09T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [],
+   "diseases": [
+    "Malaria"
+   ]
+  },
   {
    "id": "be4cf7bb0c675d71",
    "title": "Struggling to stay safe in Gaza",
@@ -44,6 +74,20 @@
    "diseases": [
     "tuberculosis"
    ]
+  },
+  {
+   "id": "7bbe286a3310350e",
+   "title": "Supply and Installation of Advanced Diagnostic imaging equipment",
+   "summary": "Rwanda has issued an invitation for bids for the supply and installation of advanced diagnostic imaging equipment under a health resilience project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486204",
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "RWA"
+   ],
+   "diseases": []
   },
   {
    "id": "00ae2b0a84913a60",
@@ -102,6 +146,34 @@
    "diseases": [
     "Antimicrobial Resistance"
    ]
+  },
+  {
+   "id": "ff0e0bde47acf3cc",
+   "title": "Supply, Delivery and Installation of Solar Panels for 206 HCs\n-Lot 1: Solar Panels for 111 HCs ($1,332,000)\n-Lot 2: Solar Panels for 95 HCs ($1,140,000)",
+   "summary": "Contract award for the supply, delivery, and installation of solar panels for 206 health centers in Cambodia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486162",
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "KHM"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "a2ded8370e835e11",
+   "title": "Supply, Delivery and Installation of Solar Panels for 206 HCs\n-Lot 1: Solar Panels for 111 HCs ($1,332,000)\n-Lot 2: Solar Panels for 95 HCs ($1,140,000)",
+   "summary": "Contract award for the supply, delivery, and installation of solar panels for 206 health centers in Cambodia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486161",
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "KHM"
+   ],
+   "diseases": []
   },
   {
    "id": "4f1e19de2705e531",
@@ -3569,6 +3641,34 @@
    "kind": "research",
    "countries": [],
    "diseases": []
+  },
+  {
+   "id": "db6e7a5342ec5de6",
+   "title": "The conformational landscape of dengue NS2B-NS3 protease is modulated by ligand stereochemistry: An integrated molecular dynamics, Markov state modeling, and explainable AI study.",
+   "summary": "Researchers used molecular dynamics and explainable AI to study how ligand stereochemistry modulates the conformational landscape of the dengue NS2B-NS3 protease.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42962481/",
+   "published_at": "2026-10-30T23:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
+  },
+  {
+   "id": "1c77c8e1d57f5e2e",
+   "title": "Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for Plasmodium spp. detection.",
+   "summary": "A study evaluated the diagnostic performance of the miLab MAL AI-driven automated digital microscopy system against standard microscopy for detecting Plasmodium species.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42961036/",
+   "published_at": "2026-10-30T11:41:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "malaria"
+   ]
   },
   {
    "id": "995a91120983d334",
