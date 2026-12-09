@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:45:03.409Z",
+ "updated_at": "2026-12-09T05:57:59.598Z",
  "insights": [
   {
    "id": "be4cf7bb0c675d71",
@@ -4506,18 +4506,6 @@
    "source_id": "who-don",
    "source_name": "WHO Disease Outbreak News",
    "kind": "outbreak",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "47110271cc0d6e09",
-   "title": "Artificial Intelligence-Driven Digital Tools for Diabetes Self-management in Children: A Scoping Review.",
-   "summary": "International journal of endocrinology and metabolism. Nakhaee Moghadam M, Amini S, Lotfi M",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42763696/",
-   "published_at": "2026-08-11T00:00:00.000Z",
-   "source_id": "pubmed-ai-tb-malaria-dengue",
-   "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
    "countries": [],
    "diseases": []
   }
