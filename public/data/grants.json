@@ -1,6 +1,43 @@
 {
- "updated_at": "2026-12-09T00:18:45.414Z",
+ "updated_at": "2026-12-09T13:37:19.488Z",
  "grants": [
+  {
+   "id": "1f41b3884c8a0dd9",
+   "title": "Health Equity Data Access Program (HEDAP)",
+   "funder": "Center for Medicare and Medicaid Services",
+   "summary": "This program funds initiatives aimed at improving health equity through better data access and analysis. It is designed for researchers, healthcare organizations, and public health entities.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": null,
+   "open_date": "2024-07-25",
+   "eligibility": [
+    "U.S. and potentially international entities depending on specific program guidelines, typically open to research institutions, healthcare organizations, and non-profits."
+   ],
+   "requirements": [
+    "Submit data access proposals focused on health equity.",
+    "Comply with federal health data privacy and security standards."
+   ],
+   "countries": [
+    "USA"
+   ],
+   "regions": [],
+   "themes": [
+    "public health",
+    "health equity",
+    "data access"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/355646",
+   "source_id": "grantsgov-global-health",
+   "source_name": "Grants.gov: global health",
+   "fetched_at": "2026-12-09T13:37:19.488Z",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "fit": null,
+   "eligible_as": null,
+   "notes": null
+  },
   {
    "id": "f4a4ef7d5c8b0fd4",
    "title": "Science of Learning and Augmented Intelligence (SL)",
