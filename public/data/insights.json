@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-09T21:19:52.059Z",
+ "updated_at": "2026-12-10T14:35:25.191Z",
  "insights": [
+  {
+   "id": "89f0eeed40e7aae4",
+   "title": "Added Value of Climate Data to Short-Term Malaria Forecasting in Mukono District, Uganda: Retrospective Benchmarking Study of Machine Learning and Time-Series Models.",
+   "summary": "This study benchmarks machine learning and time-series models using climate data for short-term malaria forecasting in Uganda.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43159381/",
+   "published_at": "2026-12-09T17:34:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "UGA"
+   ],
+   "diseases": [
+    "malaria"
+   ]
+  },
   {
    "id": "03220ff2c6c883b2",
    "title": "LIVE: Dr Tedros briefing the UN Security Council on the ongoing Ebola outbreak in the DRC",
@@ -10,6 +26,22 @@
    "source_id": "who-youtube",
    "source_name": "WHO on YouTube",
    "kind": "social",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "a972d7d997e4968c",
+   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+   "summary": "The WHO has called for a humanitarian truce in the Democratic Republic of Congo to help health teams contain an Ebola outbreak.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+   "published_at": "2026-12-09T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
    "countries": [
     "COD"
    ],
