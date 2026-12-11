@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-10T14:35:25.191Z",
+ "updated_at": "2026-12-11T07:40:28.044Z",
  "insights": [
+  {
+   "id": "a3cf0370333b7f4a",
+   "title": "Multi-cohort machine learning identifies a candidate PANoptosis-related transcriptomic signature for distinguishing active from latent tuberculosis and for tracking treatment-associated changes.",
+   "summary": "Researchers developed a machine learning transcriptomic signature to distinguish active from latent tuberculosis and monitor treatment response.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166441/",
+   "published_at": "2026-12-10T23:32:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
   {
    "id": "89f0eeed40e7aae4",
    "title": "Added Value of Climate Data to Short-Term Malaria Forecasting in Mukono District, Uganda: Retrospective Benchmarking Study of Machine Learning and Time-Series Models.",
