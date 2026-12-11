@@ -250,7 +250,7 @@
   "kind": null,
   "unit": "per 100,000 population",
   "display_name": "TB incidence",
-  "last_run": "2026-12-10T14:53:41.273Z",
+  "last_run": "2026-12-11T15:53:46.198Z",
   "last_status": "ok",
   "last_message": "196 countries, 2000–2025",
   "item_count": 196
@@ -266,7 +266,7 @@
   "kind": null,
   "unit": "per 1,000 population at risk",
   "display_name": "Malaria incidence",
-  "last_run": "2026-12-10T14:53:52.396Z",
+  "last_run": "2026-12-11T15:54:05.278Z",
   "last_status": "ok",
   "last_message": "107 countries, 2000–2025",
   "item_count": 107
@@ -282,7 +282,7 @@
   "kind": null,
   "unit": "cases",
   "display_name": "Dengue reported cases",
-  "last_run": "2026-12-10T14:53:48.198Z",
+  "last_run": "2026-12-11T15:54:00.511Z",
   "last_status": "ok",
   "last_message": "142 countries, 2000–2026",
   "item_count": 142
@@ -298,7 +298,7 @@
   "kind": null,
   "unit": "cases",
   "display_name": "Cholera reported cases",
-  "last_run": "2026-12-10T14:53:55.488Z",
+  "last_run": "2026-12-11T15:53:49.585Z",
   "last_status": "ok",
   "last_message": "71 countries, 2011–2016",
   "item_count": 71
@@ -314,7 +314,7 @@
   "kind": null,
   "unit": "cases",
   "display_name": "Measles reported cases",
-  "last_run": "2026-12-10T14:53:46.460Z",
+  "last_run": "2026-12-11T15:53:59.237Z",
   "last_status": "ok",
   "last_message": "214 countries, 2000–2025",
   "item_count": 214
@@ -330,7 +330,7 @@
   "kind": null,
   "unit": "%",
   "display_name": "HIV prevalence, adults 15–49",
-  "last_run": "2026-12-10T14:53:33.476Z",
+  "last_run": "2026-12-11T15:53:52.837Z",
   "last_status": "ok",
   "last_message": "145 countries, 2000–2025",
   "item_count": 145
