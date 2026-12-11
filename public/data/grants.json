@@ -1,38 +1,6 @@
 {
- "updated_at": "2026-12-10T17:13:38.709Z",
+ "updated_at": "2026-12-11T06:48:37.145Z",
  "grants": [
-  {
-   "id": "c82137fe39f03149",
-   "title": "Demonstration Projects for Whole-Person Health Models for Women Living with HIV in the South",
-   "funder": "Centers for Disease Control - NCHHSTP",
-   "summary": "Funds demonstration projects to implement and evaluate whole-person health models for women living with HIV in the US South. Aims to improve health outcomes and care integration for affected populations.",
-   "amount_text": null,
-   "amount_usd": null,
-   "deadline": null,
-   "open_date": "2026-07-29",
-   "eligibility": "Eligible public and private non-profit organizations, state and local governments, and academic institutions.",
-   "requirements": "Demonstration project implementation focusing on women with HIV in the US South",
-   "countries": [
-    "USA"
-   ],
-   "regions": [],
-   "themes": [
-    "HIV",
-    "Maternal and Child Health",
-    "Public Health"
-   ],
-   "url": "https://www.grants.gov/search-results-detail/363389",
-   "source_id": "grantsgov-global-health",
-   "source_name": "Grants.gov: global health",
-   "fetched_at": "2026-12-10T17:13:38.709Z",
-   "score": null,
-   "strengths": [],
-   "weaknesses": [],
-   "score_reason": null,
-   "fit": null,
-   "eligible_as": null,
-   "notes": null
-  },
   {
    "id": "f4a4ef7d5c8b0fd4",
    "title": "Science of Learning and Augmented Intelligence (SL)",
@@ -3405,6 +3373,44 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-11-07T21:06:34.547621+00:00"
+  },
+  {
+   "id": "c82137fe39f03149",
+   "title": "Demonstration Projects for Whole-Person Health Models for Women Living with HIV in the South",
+   "funder": "Centers for Disease Control - NCHHSTP",
+   "summary": "Funds demonstration projects to implement and evaluate whole-person health models for women living with HIV in the US South. Aims to improve health outcomes and care integration for affected populations.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": null,
+   "open_date": "2026-07-29",
+   "eligibility": "Eligible public and private non-profit organizations, state and local governments, and academic institutions.",
+   "requirements": "Demonstration project implementation focusing on women with HIV in the US South",
+   "countries": [
+    "USA"
+   ],
+   "regions": [],
+   "themes": [
+    "HIV",
+    "Maternal and Child Health",
+    "Public Health"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/363389",
+   "source_id": "grantsgov-global-health",
+   "source_name": "Grants.gov: global health",
+   "fetched_at": "2026-12-10T17:13:38.709+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": null,
+   "sector": null,
+   "fit": null,
+   "eligible_as": null,
+   "geography": null,
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-10T17:14:09.37775+00:00"
   }
  ]
 }
