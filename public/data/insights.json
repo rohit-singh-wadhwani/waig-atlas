@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-12T02:35:56.702Z",
+ "updated_at": "2026-12-12T18:31:24.120Z",
  "insights": [
+  {
+   "id": "1f12c232bd056ed2",
+   "title": "Health is human right, not a privilege of geography",
+   "summary": "Health is a fundamental right, not a privilege of geography. Seeking care should never push anyone into poverty. Yet high-income countries spend 300 times more on health per capita than low-income countries: $2,814 compared to just $9. This disparity is not just about wealth, it is about political w",
+   "url": "https://www.youtube.com/shorts/NWDb8J4OS9I",
+   "published_at": "2026-12-12T16:32:42.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "cbe3959eb45e7238",
+   "title": "Lung Ultrasound Severity Pattern in Hospitalized Children with Pneumonia: Associations with C-Reactive Protein, Hospital Stay and Hematological Indices.",
+   "summary": "Diagnostics (Basel, Switzerland). Isac R, Vlad LA, Stolojanu CA",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43174379/",
+   "published_at": "2026-12-12T05:33:00.000Z",
+   "source_id": "pubmed-cough-acoustics",
+   "source_name": "PubMed: cough acoustics",
+   "kind": "research",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "d476010a42985d0d",
+   "title": "A Hybrid Convolutional-Capsule Network with Multi-Domain Acoustic Features for COVID-19 Screening from Crowd-Sourced Cough Recordings.",
+   "summary": "Journal of clinical medicine. Jahangir R, Alturki N, Alreshoodi M",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43175218/",
+   "published_at": "2026-12-12T05:33:00.000Z",
+   "source_id": "pubmed-cough-acoustics",
+   "source_name": "PubMed: cough acoustics",
+   "kind": "research",
+   "countries": [],
+   "diseases": []
+  },
   {
    "id": "ef8d8382e5a5c6a3",
    "title": "Insecurity is the single-biggest barrier to bringing the outbreak of Ebola in DRC under control",
@@ -16,6 +52,18 @@
    "diseases": [
     "Ebola"
    ]
+  },
+  {
+   "id": "6b10887188bace8a",
+   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+   "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+   "published_at": "2026-12-11T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [],
+   "diseases": []
   },
   {
    "id": "03356efa8e481dfd",
@@ -58,6 +106,138 @@
    ]
   },
   {
+   "id": "b912aa13c8736142",
+   "title": "DESIGN, SUPPLY, INSTALLATION, CONFIGURATION, TESTING, COMMISSIONING AND MAINTENANCE IN LOTS:\n\nLot 1:  NATIONAL ONE HEALTH INTEGRATED SURVEILLANCE SOFTWARE (OHISS) PLATFORM\n\nLot 2: NATIONAL LABORATORY INFORMATION MANAGEMENT   SYSTEM (NLIMS)",
+   "summary": "Invitation for Bids · Guyana · Guyana One Health Project · Deadline 2027-02-11T00:00:00Z",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487075",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "1fe136b73521dd67",
+   "title": "Procurement of civil work for the construction of  Veterinary Clinics type B in G/Dhamole Woreda",
+   "summary": "Contract Award · Ethiopia · Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486961",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "b30d28d7a2db9b4c",
+   "title": "Acquisition et installation des instincteurs à l'UCP dans le cadre de Sécurité Santé au Travail au Profit de l'UCP",
+   "summary": "Contract Award · Chad · Health System Performance Strengthening Project",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486935",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "01ab8af5f8c8649e",
+   "title": "Procurement of civil work for the construction of Veterinary Clinics type B in S/Barduga Woreda",
+   "summary": "Contract Award · Ethiopia · Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486974",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "52fffd619d20dd69",
+   "title": "Procurement of civil work for the construction of Veterinary Clinics type B in Kumbi Woreda",
+   "summary": "Contract Award · Ethiopia · Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486958",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "8e300a2c50bf843b",
+   "title": "Contractualisation avec les Ets LOFILS pour la distribution urgente des intrants nutritionnels aux ESS dans la province du KASAÏ CENTRAL.",
+   "summary": "Contract Award · Congo, Democratic Republic of · DRC Multisectoral Nutrition and Health Project",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486972",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "efd24c836f7bdc91",
+   "title": "CONSTRUCCIÓN DEL ÁREA MATERNO INFANTIL EN LA UNIDAD DE SALUD BARRIOS, SAN SALVADOR",
+   "summary": "Contract Award · El Salvador · Growing up Healthy Together: Comprehensive Early Childhood Development in El Salvador",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487039",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "c7e9374dc5157eb9",
+   "title": "ADECUACIÓN Y REHABILITACIÓN DE INFRAESTRUCTURA PARA SALAS DE LACTANCIA MATERNA, REGIÓN DE OCCIDENTE; LOTE  5, LOTE 6 Y LOTE 7.",
+   "summary": "Contract Award · El Salvador · Growing up Healthy Together: Comprehensive Early Childhood Development in El Salvador",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487042",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "6513b7635f8bd4a7",
+   "title": "Health Security Program in Western and Central Africa, Nigeria - Phase II",
+   "summary": "General Procurement Notice · Nigeria · Health Security Program in Western and Central Africa, Nigeria - Phase II",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487002",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "d326f7ee314df61c",
+   "title": "Rehabilitation of DHC and RHS: Lot 1 - Rehabilitation of DHC in the center of Ayni Dis.; Lot 2 - Rehabilitation of Pokhut RHC in Ayni Dis.; Lot 3 - Rehabilitation of Chashmasor RHC in Shahriston Dis.; Lot 4 - Rehabilitation of Palos RHC in Buston City.",
+   "summary": "Invitation for Bids · Tajikistan · Tajikistan Millati Solim Project · Deadline 2027-01-08T00:00:00Z",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487013",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "1ac0a1b1d9b2d1df",
+   "title": "Procurement Consultant",
+   "summary": "Contract Award · Ukraine · Transforming Healthcare through Reform and Investments in Efficiency",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487033",
+   "published_at": "2026-12-11T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
    "id": "a3cf0370333b7f4a",
    "title": "Multi-cohort machine learning identifies a candidate PANoptosis-related transcriptomic signature for distinguishing active from latent tuberculosis and for tracking treatment-associated changes.",
    "summary": "Researchers developed a machine learning transcriptomic signature to distinguish active from latent tuberculosis and monitor treatment response.",
@@ -70,6 +250,18 @@
    "diseases": [
     "tuberculosis"
    ]
+  },
+  {
+   "id": "12ac4f52109e74a3",
+   "title": "Consultant for veterinary curriculum update with cross-sectoral One Health Integration",
+   "summary": "Consultancy to update veterinary curricula with One Health integration across Central Asia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486897",
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
   },
   {
    "id": "1ddba0828d20c951",
@@ -4780,18 +4972,6 @@
    "source_id": "pubmed-cough-acoustics",
    "source_name": "PubMed: cough acoustics",
    "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "cf7fedaca5439db5",
-   "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
-   "summary": "The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo is in a phase of intense transmission. It is the largest Ebola outbreak ever reported in the country and expanding faster than any previous Ebola outbreak. The epidemic is increasingly characterized by sustained tran",
-   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON615",
-   "published_at": "2026-08-14T15:38:29.000Z",
-   "source_id": "who-don",
-   "source_name": "WHO Disease Outbreak News",
-   "kind": "outbreak",
    "countries": [],
    "diseases": []
   }
