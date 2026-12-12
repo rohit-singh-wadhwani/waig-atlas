@@ -1,6 +1,62 @@
 {
- "updated_at": "2026-12-11T07:40:28.044Z",
+ "updated_at": "2026-12-12T02:35:56.702Z",
  "insights": [
+  {
+   "id": "ef8d8382e5a5c6a3",
+   "title": "Insecurity is the single-biggest barrier to bringing the outbreak of Ebola in DRC under control",
+   "summary": "The WHO Director-General highlighted insecurity as the primary barrier to controlling the Ebola outbreak in the Democratic Republic of the Congo.",
+   "url": "https://www.youtube.com/shorts/SuurK21IMOQ",
+   "published_at": "2026-12-11T15:02:05.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "outbreak",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "03356efa8e481dfd",
+   "title": "Artificial intelligence-assisted diagnosis and differential diagnosis of pediatric bronchiolitis: a mini review.",
+   "summary": "A mini-review discusses the application of artificial intelligence for the diagnosis and differential diagnosis of pediatric bronchiolitis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169263/",
+   "published_at": "2026-12-11T11:29:00.000Z",
+   "source_id": "pubmed-cough-acoustics",
+   "source_name": "PubMed: cough acoustics",
+   "kind": "research",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "822b8c2fa6e36394",
+   "title": "Artificial intelligence in malaria surveillance: promise, pitfalls, and pathways forward.",
+   "summary": "This journal article examines the promises and pitfalls of utilizing artificial intelligence in malaria surveillance.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167793/",
+   "published_at": "2026-12-11T05:38:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "malaria"
+   ]
+  },
+  {
+   "id": "e3d2db601d6ca989",
+   "title": "MuSpec: an unsupervised multi-scale spatial-niche encoder recovers conserved granuloma niches and generates computational host-directed repurposing hypotheses in human pulmonary tuberculosis.",
+   "summary": "Researchers developed an unsupervised spatial-niche encoder to analyze conserved granuloma niches and identify host-directed drug repurposing hypotheses for pulmonary tuberculosis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167860/",
+   "published_at": "2026-12-11T05:38:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
   {
    "id": "a3cf0370333b7f4a",
    "title": "Multi-cohort machine learning identifies a candidate PANoptosis-related transcriptomic signature for distinguishing active from latent tuberculosis and for tracking treatment-associated changes.",
@@ -14,6 +70,90 @@
    "diseases": [
     "tuberculosis"
    ]
+  },
+  {
+   "id": "1ddba0828d20c951",
+   "title": "Procurement of  Medicines, Consumables, and Laboratory Health Products for Hospitals ,Hubs and Spokes",
+   "summary": "A contract award for procuring medicines, consumables, and laboratory health products under a health services project in Sierra Leone.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486781",
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SLE"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "cc1f6f91d3c36187",
+   "title": "Procurement of  Medicines, Consumables, and Laboratory Health Products for Hospitals ,Hubs and Spokes",
+   "summary": "A contract award for procuring medicines, consumables, and laboratory health products under a health services project in Sierra Leone.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486734",
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SLE"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "8d8a34940f05a335",
+   "title": "Procurement of  Medicines, Consumables, and Laboratory Health Products for Hospitals ,Hubs and Spokes",
+   "summary": "A contract award for procuring medicines, consumables, and laboratory health products under a health services project in Sierra Leone.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486771",
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SLE"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "1f4c8087ccd036f2",
+   "title": "Contractualisation avec la CDR CEDIMET pour la distribution urgente des intrants nutritionnels aux ESS dans la province du KASAÏ",
+   "summary": "A contract award for the urgent distribution of nutritional inputs to health facilities in the Kasaï province of the Democratic Republic of the Congo.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486788",
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "COD"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "51154d323e2d900a",
+   "title": "Contractualisation avec la CDR CAMEBASU pour la distribution urgente des intrants nutritionnels aux ESS dans la province du Kwilu.",
+   "summary": "A contract award for the urgent distribution of nutritional inputs to health facilities in the Kwilu province of the Democratic Republic of the Congo.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486786",
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "COD"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "74017dbba3d5b3ee",
+   "title": "Political Violence Insurance of health sector supplies - Darfur",
+   "summary": "A contract award for political violence insurance covering health sector supplies in Darfur, Sudan.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486877",
+   "published_at": "2026-12-10T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "SDN"
+   ],
+   "diseases": []
   },
   {
    "id": "89f0eeed40e7aae4",
