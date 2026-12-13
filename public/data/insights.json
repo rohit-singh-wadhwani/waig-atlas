@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T18:31:24.120Z",
+ "updated_at": "2026-12-13T09:10:24.524Z",
  "insights": [
   {
    "id": "1f12c232bd056ed2",
@@ -4962,18 +4962,6 @@
    "diseases": [
     "malaria"
    ]
-  },
-  {
-   "id": "a07a0ff572a06871",
-   "title": "On-device cough detection and respiratory disease classification enhanced by generative data augmentation.",
-   "summary": "Computers in biology and medicine. Kontogiannis G, Tzamalis P, Giannikopoulos A",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42229246/",
-   "published_at": "2026-08-15T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
-   "kind": "research",
-   "countries": [],
-   "diseases": []
   }
  ]
 }
