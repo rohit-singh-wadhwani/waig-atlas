@@ -1,0 +1,102 @@
+{
+ "updated_at": "2026-12-14T18:58:49.363847+00:00",
+ "sources": [
+  {
+   "name": "VIIRS night-time lights",
+   "url": "https://eogdata.mines.edu/products/vnl/",
+   "page": "https://eogdata.mines.edu/products/vnl/",
+   "ok": null,
+   "note": "Downloads need a registered account, so the automatic weekly refresh cannot fetch them. Poverty comes from Census 2021; urbanicity from population and building density.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "Night-time light intensity, ~500 m",
+   "use": "Poverty and urbanicity proxy",
+   "aurum": "replaced"
+  },
+  {
+   "name": "ESA WorldCover land use",
+   "url": "https://esa-worldcover.org/",
+   "page": "https://esa-worldcover.org/",
+   "ok": null,
+   "note": "Not needed for current outputs; blank areas are already explained by WorldPop (no people mapped). Can be added to name what blank areas are.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "Land cover classes, 10 m",
+   "use": "Urbanicity; what blank areas are",
+   "aurum": "replaced"
+  },
+  {
+   "name": "HRSL and GHSL gridded population",
+   "url": "https://human-settlement.emergency.copernicus.eu/",
+   "page": "https://human-settlement.emergency.copernicus.eu/",
+   "ok": null,
+   "note": "WorldPop 2026 is used instead: a second population layer would give two totals for the same place. GHSL density thresholds are applied to WorldPop.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "Population on 30-100 m grids",
+   "use": "Population denominators",
+   "aurum": "replaced"
+  },
+  {
+   "name": "DHS 2022 cluster data (GPS)",
+   "url": "https://dhsprogram.com/data/Access-Instructions.cfm",
+   "page": "https://dhsprogram.com/data/Access-Instructions.cfm",
+   "ok": null,
+   "note": "Cluster files need an approved DHS data request. Regional DHS 2022 indicators are used meanwhile.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "Survey clusters with nutrition and wealth, GPS displaced",
+   "use": "Covariates and validation",
+   "aurum": "replaced"
+  },
+  {
+   "name": "District Assembly lists of markets, stations, ports, prisons, mines",
+   "url": "https://www.ghanadistricts.gov.gh/",
+   "page": "https://www.ghanadistricts.gov.gh/",
+   "ok": null,
+   "note": "No public machine-readable lists found; OpenStreetMap is used. AIG to supply or verify.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "Official points of interest",
+   "use": "Congregate and occupational exposure",
+   "aurum": "share"
+  },
+  {
+   "name": "Ghana Health Service facility list (2012)",
+   "url": "https://data.gov.gh/dataset/health-facilities-ghana",
+   "page": "https://data.gov.gh/dataset/health-facilities-ghana",
+   "ok": null,
+   "note": "data.gov.gh is not reachable from the automatic refresh, and the 2012 list is old. The WHO/KEMRI list covers public facilities including CHPS; a current GHS list with private and CHAG facilities would fill the gap.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "Public, CHAG and private facilities",
+   "use": "Facility list",
+   "aurum": "share"
+  },
+  {
+   "name": "X (Twitter) posts",
+   "url": "https://developer.x.com/en/products/x-api",
+   "page": "https://developer.x.com/en/products/x-api",
+   "ok": null,
+   "note": "Reading posts needs a paid X API plan. The AI ranking reads news and research instead.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "Public posts naming Ghanaian places",
+   "use": "Early reports of TB clusters",
+   "aurum": null
+  },
+  {
+   "name": "DHIMS2, TB e-Tracker, GxAlert",
+   "url": "https://dhims.chimgh.org/",
+   "page": "https://dhims.chimgh.org/",
+   "ok": null,
+   "note": "Need data-sharing agreements with NTP / GHS. The DHIMS2 connector is built and waiting for a read-only account.",
+   "at": "2026-12-14T18:58:49.363847+00:00",
+   "group": "Not used yet",
+   "gives": "District TB notifications, case records, GeneXpert results",
+   "use": "Measured district gaps and outcomes",
+   "aurum": "share"
+  }
+ ],
+ "error": "Traceback (most recent call last):\n  File \"/home/runner/work/waig-atlas/waig-atlas/scripts/tb/build.py\", line 770, in <module>\n    main()\n  File \"/home/runner/work/waig-atlas/waig-atlas/scripts/tb/build.py\", line 379, in main\n    dists = gss_districts()\n            ^^^^^^^^^^^^^^^\n  File \"/home/runner/work/waig-atlas/waig-atlas/scripts/tb/build.py\", line 91, in gss_districts\n    z = zipfile.ZipFile(io.BytesIO(get(url, timeout=300).content))\n                                   ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/waig-atlas/waig-atlas/scripts/tb/tblib.py\", line 67, in get\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://statsbank.statsghana.gov.gh/assets/geofiles.zip\n"
+}
