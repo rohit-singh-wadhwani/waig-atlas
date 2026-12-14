@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T09:10:24.524Z",
+ "updated_at": "2026-12-14T01:06:07.162Z",
  "insights": [
   {
    "id": "1f12c232bd056ed2",
@@ -35,6 +35,20 @@
    "source_name": "PubMed: cough acoustics",
    "kind": "research",
    "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "ddfd13659cd2c810",
+   "title": "Acquisition et acheminement des SRO/zinc/paracétamol/amoxicilline pour les sites communautaires",
+   "summary": "Madagascar awarded a contract for procuring essential medicines like ORS, zinc, and antibiotics for community-level health sites.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487129",
+   "published_at": "2026-12-12T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "MDG"
+   ],
    "diseases": []
   },
   {
