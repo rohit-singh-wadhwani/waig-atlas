@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-14T19:36:20.521Z",
+ "updated_at": "2026-12-15T15:30:19.763Z",
  "insights": [
+  {
+   "id": "abeacdd0c4f41a1b",
+   "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+   "summary": "In 2025, WHO tracked 401 acute public health events globally, with infectious diseases making up nearly 80 percent of the total. The African Region recorded high numbers of events, highlighting ongoing needs for surveillance and disease intelligence.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635",
+   "published_at": "2026-12-15T15:29:17.611Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [],
+   "diseases": [
+    "avian influenza",
+    "mpox",
+    "measles"
+   ]
+  },
+  {
+   "id": "d0c4227a56a8255d",
+   "title": "Conduct Integrated One Health Surveillance for Acute Respiratory Diseases with Epidemic Potential For Maintenance and Development:\nTest materials and consumables for Avian Influenza surveillance",
+   "summary": "Indonesia awarded a contract for test materials and consumables to support integrated One Health surveillance for acute respiratory diseases with epidemic potential.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487379",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": [
+    "avian influenza",
+    "respiratory diseases"
+   ]
+  },
   {
    "id": "1f12c232bd056ed2",
    "title": "Health is human right, not a privilege of geography",
