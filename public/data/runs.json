@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "health",
+   "at": "2026-12-16T11:57:27.875Z",
+   "ok": true,
+   "message": "6 indicators"
+  },
+  {
    "job": "insights",
    "at": "2026-12-16T08:42:03.458Z",
    "ok": true,
@@ -353,12 +359,6 @@
    "at": "2026-12-06T09:28:11.159Z",
    "ok": true,
    "message": "0 new calls added (5 candidates), 101 tracked · Gemini 1/1 calls ok"
-  },
-  {
-   "job": "health",
-   "at": "2026-12-06T08:19:11.642Z",
-   "ok": true,
-   "message": "6 indicators"
   }
  ]
 }
