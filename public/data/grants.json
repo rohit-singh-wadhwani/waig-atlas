@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T06:47:12.514Z",
+ "updated_at": "2026-12-16T13:45:00.654Z",
  "grants": [
   {
    "id": "f4a4ef7d5c8b0fd4",
@@ -3411,6 +3411,74 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-12-10T17:14:09.37775+00:00"
+  },
+  {
+   "id": "sc_a3c92b63a5fc528c",
+   "title": "OpenAI Foundation commits $100M to nonprofit AI capacity | Magica",
+   "funder": "OpenAI Foundation",
+   "summary": "The OpenAI Foundation's Frontier for All initiative provides nonprofits with two-year embedded engineering fellows, technical grants, and expert support to build internal AI capacity. This is an exceptional opportunity for WAIG to scale our health and education AI systems with dedicated engineering talent.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": null,
+   "open_date": null,
+   "eligibility": "NPO (Nonprofit organization)",
+   "requirements": "Host organizations must have existing technical teams for fellows to join; hosts employ fellows and direct their work.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [],
+   "url": "https://magica.com/news/openai-foundation-frontier-for-all-nonprofit-ai-funding",
+   "source_id": "scout-web-foundations",
+   "source_name": "Foundation & tech-philanthropy calls (free web search)",
+   "fetched_at": "2026-12-16T13:43:13.789+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": "Rolling",
+   "sector": "Cross-cutting (AI Capacity Building / Global Health & Education)",
+   "fit": null,
+   "eligible_as": null,
+   "geography": "Global",
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-16T13:43:13.789+00:00"
+  },
+  {
+   "id": "sc_0e8766e624a609da",
+   "title": "OpenAI launches $50 million fund to support nonprofits, community organizations",
+   "funder": "OpenAI",
+   "summary": "A $50 million fund launched by OpenAI to support nonprofit and community organizations leveraging artificial intelligence. This initiative provides vital grant capital for scaling AI deployments in mission-driven sectors.",
+   "amount_text": "Unspecified up to fund limits",
+   "amount_usd": 5000000,
+   "deadline": null,
+   "open_date": null,
+   "eligibility": "NPO or Community Organisation",
+   "requirements": "Must be a nonprofit or community organisation applying AI for social good.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [],
+   "url": "https://ca.finance.yahoo.com/news/openai-launches-50-million-fund-185157115.html",
+   "source_id": "scout-web-foundations",
+   "source_name": "Foundation & tech-philanthropy calls (free web search)",
+   "fetched_at": "2026-12-16T13:43:13.789+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": "Rolling / Newly Announced",
+   "sector": "Cross-cutting (AI Tools for Social Impact)",
+   "fit": null,
+   "eligible_as": null,
+   "geography": "Global",
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-16T13:43:13.789+00:00"
   }
  ]
 }
