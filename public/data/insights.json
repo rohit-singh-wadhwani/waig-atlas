@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-12-15T15:30:19.763Z",
+ "updated_at": "2026-12-16T08:42:03.456Z",
  "insights": [
+  {
+   "id": "f87b1da3c7b5f43e",
+   "title": "24 hours to detect and understand health threats: Aligning global solutions to local challenges",
+   "summary": "The WHO Hub for Pandemic and Epidemic Intelligence is advancing fellowships to connect local public health challenges with global research networks for rapid threat detection.",
+   "url": "https://www.youtube.com/watch?v=e0CY-6svfR8",
+   "published_at": "2026-12-15T20:39:40.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [],
+   "diseases": []
+  },
   {
    "id": "abeacdd0c4f41a1b",
    "title": "WHO’s Global Public Health Intelligence Activities – 2025",
@@ -4993,22 +5005,6 @@
    "kind": "research",
    "countries": [],
    "diseases": []
-  },
-  {
-   "id": "cf4b4a470a8b44ce",
-   "title": "A YOLOv8-based dual-validation study against nine experienced microscopists for detection of intraerythrocytic Plasmodium species and cellular mimics on Giemsa-stained thin films in an Indonesian endemic setting.",
-   "summary": "Researchers evaluated a YOLOv8-based computer vision model against human microscopists for detecting Plasmodium species on blood films in Indonesia.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42607623/",
-   "published_at": "2026-08-17T23:39:00.000Z",
-   "source_id": "pubmed-ai-tb-malaria-dengue",
-   "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
-   "countries": [
-    "IDN"
-   ],
-   "diseases": [
-    "malaria"
-   ]
   }
  ]
 }
