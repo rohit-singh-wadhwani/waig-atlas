@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-16T08:42:03.456Z",
+ "updated_at": "2026-12-16T19:31:22.372Z",
  "insights": [
+  {
+   "id": "4f9b7bb1ec531a86",
+   "title": "Congratulations Bhutan on becoming malaria-free!",
+   "summary": "Bhutan has been officially certified as malaria-free by the WHO, acknowledging sustained public health efforts. This milestone highlights successful national disease elimination strategies.",
+   "url": "https://www.youtube.com/shorts/tzESkxCfH0A",
+   "published_at": "2026-12-16T14:06:06.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [
+    "BTN"
+   ],
+   "diseases": [
+    "malaria"
+   ]
+  },
+  {
+   "id": "ae5578a4e97a84ff",
+   "title": "WHO Director-General Dr Tedros congratulates Bhutan on its certification as malaria-free",
+   "summary": "The WHO certified Bhutan as malaria-free following six decades of political commitment and cross-border collaboration.",
+   "url": "https://www.youtube.com/watch?v=2Q4ZEJ-a5Xo",
+   "published_at": "2026-12-16T13:54:32.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "social",
+   "countries": [
+    "BTN"
+   ],
+   "diseases": [
+    "malaria"
+   ]
+  },
+  {
+   "id": "044a6c8decaae3ec",
+   "title": "Bhutan certified malaria-free by WHO",
+   "summary": "The WHO has certified Bhutan as malaria-free, recognizing the country's long-term commitment to controlling and eliminating the disease.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+   "published_at": "2026-12-16T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [
+    "BTN"
+   ],
+   "diseases": [
+    "malaria"
+   ]
+  },
   {
    "id": "f87b1da3c7b5f43e",
    "title": "24 hours to detect and understand health threats: Aligning global solutions to local challenges",
@@ -28,6 +76,74 @@
     "mpox",
     "measles"
    ]
+  },
+  {
+   "id": "3857a8e1d8f87c95",
+   "title": "Design, Customization, Configuration, Installation, Training and Commissioning of Laboratory Information management system (LIMS) for Pharmacy and Poisons Board Quality Control Laboratory",
+   "summary": "A contract award for the implementation of a Laboratory Information Management System for a quality control laboratory in Eastern and Southern Africa.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487627",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "a7b72a706c3dbd6f",
+   "title": "Procurement of Reagents and Consumables for Point-of-Care Testing (POCT) of Disease Specimens at Points of Entry",
+   "summary": "A contract award for procuring reagents and consumables for point-of-care testing at points of entry in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487472",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "b42627d8f6ddef70",
+   "title": "Procurement of Consumable Supplies - Package 1\nActivities to develop and strengthen capacity building in the field of ARI diagnostic technology in preparation for the pandemic.",
+   "summary": "A contract award for consumable supplies to strengthen diagnostic technology capacity for acute respiratory infections in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487559",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "d732d351337b7455",
+   "title": "Procurement of Consumable Materials - Package 2\nAnimal Laboratory Development Activities",
+   "summary": "Indonesia awarded a contract for consumable materials to support animal laboratory development under a pandemic preparedness project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487574",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "b095052d1036c987",
+   "title": "Procurement of 128 Motor Bikes with Helmets",
+   "summary": "Zambia procured 128 motorbikes and helmets to support health emergency preparedness, response, and resilience activities.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487464",
+   "published_at": "2026-12-14T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "ZMB"
+   ],
+   "diseases": []
   },
   {
    "id": "d0c4227a56a8255d",
