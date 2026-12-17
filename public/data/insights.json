@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:02:33.320Z",
+ "updated_at": "2026-12-17T17:58:25.584Z",
  "insights": [
   {
    "id": "4f9b7bb1ec531a86",
@@ -50,6 +50,144 @@
    ]
   },
   {
+   "id": "42fd055dcdcd9100",
+   "title": "Procurement of Equipment for the ANARME Laboratory and Procurement of modular laboratories for the central and northern regions.",
+   "summary": "Mozambique has issued an invitation for bids for laboratory equipment and modular laboratories as part of a health emergency project.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00488020",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "MOZ"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "8e2671499dac2072",
+   "title": "Aquisição de 25 MINI Impressoras e 50 toners para o hospital e centro de Saúde e 20UPS de 20KVA para o laboratório.",
+   "summary": "Procurement of mini printers, toners, and uninterruptible power supplies for laboratories and health centers in Eastern and Southern Africa.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00488022",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [],
+   "diseases": []
+  },
+  {
+   "id": "be544746c1c0dba4",
+   "title": "Procurement of Capital Expenditure for Equipment and Machinery - Package 8\nActivities:\n1. Animal Laboratory Development;\n2. Human Pathogen Genomic Surveillance;\n3. Animal Pathogen Genomic Surveillance",
+   "summary": "Contract award for equipment and machinery to support human and animal pathogen genomic surveillance in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487837",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "6299a32a5c3b206f",
+   "title": "Procurement of ILI-SARI sentinel surveillance examination reagents in reference laboratories",
+   "summary": "Procurement of examination reagents for influenza-like illness and SARI sentinel surveillance in Indonesian reference laboratories.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487806",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "6729c5df60b82e11",
+   "title": "Procurement of Consumable Materials - Package 3\nTriangulate Surveillance Activities",
+   "summary": "Procurement of consumable materials to support triangulated disease surveillance activities in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487805",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "31e6b7805b08f091",
+   "title": "Procurement of Consumable Materials - Package 7\nHuman Pathogen Genomic Surveillance Activities",
+   "summary": "Procurement of consumable materials dedicated to human pathogen genomic surveillance activities in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487917",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "c343ba7212d4eae4",
+   "title": "Procurement of Consumable Materials - Package 5\nAnimal Pathogen Genomic Surveillance Activities",
+   "summary": "Procurement of consumable materials dedicated to animal pathogen genomic surveillance activities in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487818",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "e12f85e7ecb760d3",
+   "title": "Procurement of Consumable Materials - Package 4\nHuman Pathogen Genomic Surveillance Activities",
+   "summary": "Contract awarded for procuring consumable materials for human pathogen genomic surveillance in Indonesia. This supports national capacity for infectious disease monitoring.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487809",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "0188e7425ccbcf3c",
+   "title": "Procurement of Consumable Materials - Package 6\nHuman Pathogen Genomic Surveillance and Animal Pathogen Genomic Surveillance Activities",
+   "summary": "Contract awarded for consumable materials to support human and animal pathogen genomic surveillance in Indonesia. This aids zoonotic disease tracking and pandemic preparedness.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487890",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
+   "id": "15620f539af0ed47",
+   "title": "Procurement of Capital Expenditure for Equipment and Machinery - Package 9",
+   "summary": "Contract awarded for capital equipment and machinery to support genomic surveillance activities in Indonesia. It reinforces laboratory infrastructure for pathogen detection.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487861",
+   "published_at": "2026-12-16T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
+  },
+  {
    "id": "f87b1da3c7b5f43e",
    "title": "24 hours to detect and understand health threats: Aligning global solutions to local challenges",
    "summary": "The WHO Hub for Pandemic and Epidemic Intelligence is advancing fellowships to connect local public health challenges with global research networks for rapid threat detection.",
@@ -76,6 +214,20 @@
     "mpox",
     "measles"
    ]
+  },
+  {
+   "id": "62d43080a97ad2dc",
+   "title": "Procurement of Surveillance Services for Diseases with Potential for Outbreaks/Epidemics",
+   "summary": "The World Bank has awarded a contract for surveillance services focused on diseases with outbreak and epidemic potential in Indonesia.",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487780",
+   "published_at": "2026-12-15T00:00:00.000Z",
+   "source_id": "worldbank-health-tenders",
+   "source_name": "World Bank: health procurement notices",
+   "kind": "tender",
+   "countries": [
+    "IDN"
+   ],
+   "diseases": []
   },
   {
    "id": "3857a8e1d8f87c95",
