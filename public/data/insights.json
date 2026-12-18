@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T22:14:47.369Z",
+ "updated_at": "2026-12-18T05:35:56.560Z",
  "insights": [
   {
    "id": "4f9b7bb1ec531a86",
@@ -5232,42 +5232,6 @@
    "summary": "Veterinary research. Monié-Ibanes M, Sikht FZ, Hygonenq MC",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42665823/",
    "published_at": "2026-08-28T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
-   "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "8f4cf3df9ab0572d",
-   "title": "Seroprevalence and molecular surveillance of Dirofilaria immitis in shelter dogs from central New Mexico, USA.",
-   "summary": "Parasites & vectors. Kelly MA, Starnes A, Schech M",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42625234/",
-   "published_at": "2026-08-20T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
-   "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "347f49235548ee83",
-   "title": "Retrospective review of clinical and anesthetic findings in 164 heartworm-positive dogs undergoing spay-neuter surgery.",
-   "summary": "Parasites & vectors. Salob M, DiGangi BA",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42625191/",
-   "published_at": "2026-08-20T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
-   "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "b11bec91069e8e07",
-   "title": "Pulmonary function estimation and reliability assessment using hybrid-optimized ensemble learning.",
-   "summary": "Physiological measurement. Zhu J, Yan D, Sun C",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42561996/",
-   "published_at": "2026-08-20T00:00:00.000Z",
    "source_id": "pubmed-cough-acoustics",
    "source_name": "PubMed: cough acoustics",
    "kind": "research",
