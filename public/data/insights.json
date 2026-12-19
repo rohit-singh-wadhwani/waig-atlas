@@ -1,6 +1,65 @@
 {
- "updated_at": "2026-12-19T00:40:23.109Z",
+ "updated_at": "2026-12-19T09:24:49.173Z",
  "insights": [
+  {
+   "id": "87547e810d2337c9",
+   "title": "Mpox clade Ia, Germany",
+   "summary": "Germany reported its first cases of mpox clade Ia, marking the first documented outbreak of this clade outside Africa with community transmission.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+   "published_at": "2026-12-18T19:00:00.000Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [
+    "DEU"
+   ],
+   "diseases": [
+    "mpox"
+   ]
+  },
+  {
+   "id": "dd8322ecce24af9d",
+   "title": "Yellow fever - WHO African Region",
+   "summary": "Yellow fever transmission continues across multiple countries in the WHO African Region, with 164 confirmed cases reported since January 2026.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+   "published_at": "2026-12-18T19:00:00.000Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [
+    "BFA",
+    "CMR",
+    "CAF",
+    "CIV",
+    "GHA",
+    "GIN",
+    "LBR",
+    "NGA",
+    "SSD",
+    "TGO"
+   ],
+   "diseases": [
+    "yellow fever"
+   ]
+  },
+  {
+   "id": "600341420a7df4c5",
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "summary": "The Democratic Republic of the Congo continues to report sustained transmission of Ebola disease caused by the Bundibugyo virus, with over 13,000 confirmed cases.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+   "published_at": "2026-12-18T18:10:06.000Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [
+    "COD",
+    "NGA",
+    "KEN"
+   ],
+   "diseases": [
+    "ebola"
+   ]
+  },
   {
    "id": "0b0feb42e54e95da",
    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
@@ -30,6 +89,18 @@
    "diseases": [
     "dengue"
    ]
+  },
+  {
+   "id": "bfb2d6c5ca61b4c7",
+   "title": "Development of a deep learning-based classification method for distinguishing wet and dry cough sounds in older adults: a retrospective study.",
+   "summary": "A retrospective study developed a deep learning-based classification method to distinguish between wet and dry cough sounds in older adults.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199957/",
+   "published_at": "2026-12-17T05:43:00.000Z",
+   "source_id": "pubmed-cough-acoustics",
+   "source_name": "PubMed: cough acoustics",
+   "kind": "research",
+   "countries": [],
+   "diseases": []
   },
   {
    "id": "4f9b7bb1ec531a86",
