@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-19T09:24:49.173Z",
+ "updated_at": "2026-12-19T17:11:52.049Z",
  "insights": [
+  {
+   "id": "98af45b8bb491081",
+   "title": "Nipah virus infection-India",
+   "summary": "India reported its first cases of Nipah virus in Telangana State, with seven confirmed cases and five deaths linked to potential palm wine consumption.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+   "published_at": "2026-12-19T17:11:08.504Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "Nipah virus infection"
+   ]
+  },
   {
    "id": "87547e810d2337c9",
    "title": "Mpox clade Ia, Germany",
