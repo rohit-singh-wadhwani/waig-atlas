@@ -10,7 +10,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-19T06:57:35.323Z",
+  "last_run": "2026-12-19T08:39:08.884Z",
   "last_status": "ok",
   "last_message": "60 items, 0 new",
   "item_count": 60
@@ -26,7 +26,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-19T06:57:34.543Z",
+  "last_run": "2026-12-19T08:39:07.414Z",
   "last_status": "ok",
   "last_message": "60 items, 0 new",
   "item_count": 60
@@ -42,9 +42,9 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-19T06:57:37.397Z",
+  "last_run": "2026-12-19T08:39:08.441Z",
   "last_status": "ok",
-  "last_message": "1 items, 1 new",
+  "last_message": "1 items, 0 new",
   "item_count": 1
  },
  {
@@ -74,7 +74,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-19T06:57:36.615Z",
+  "last_run": "2026-12-19T08:39:06.621Z",
   "last_status": "ok",
   "last_message": "20 items, 0 new",
   "item_count": 20
@@ -426,9 +426,9 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:36.731Z",
-  "last_status": "skipped",
-  "last_message": "Skipped: Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
+  "last_run": "2026-12-19T08:24:09.736Z",
+  "last_status": "error",
+  "last_message": "Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
   "item_count": 0
  },
  {
@@ -442,9 +442,9 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:35.344Z",
-  "last_status": "error",
-  "last_message": "Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
+  "last_run": "2026-12-19T08:24:10.594Z",
+  "last_status": "skipped",
+  "last_message": "Skipped: Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
   "item_count": 0
  },
  {
@@ -458,7 +458,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:38.622Z",
+  "last_run": "2026-12-19T08:24:11.984Z",
   "last_status": "skipped",
   "last_message": "Skipped: Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
   "item_count": 0
@@ -474,7 +474,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:37.680Z",
+  "last_run": "2026-12-19T08:24:12.269Z",
   "last_status": "skipped",
   "last_message": "Skipped: Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
   "item_count": 0
@@ -490,7 +490,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:38.015Z",
+  "last_run": "2026-12-19T08:24:11.411Z",
   "last_status": "skipped",
   "last_message": "Skipped: Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
   "item_count": 0
@@ -506,7 +506,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:38.323Z",
+  "last_run": "2026-12-19T08:24:11.695Z",
   "last_status": "skipped",
   "last_message": "Skipped: Gemini Google Search needs billing enabled on the Gemini key (free tier has no search quota). The free \"web search\" sources cover this meanwhile.",
   "item_count": 0
@@ -522,7 +522,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:47.250Z",
+  "last_run": "2026-12-19T08:24:26.695Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -538,7 +538,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:50.849Z",
+  "last_run": "2026-12-19T08:24:32.665Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -554,7 +554,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:43.984Z",
+  "last_run": "2026-12-19T08:24:24.014Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -570,7 +570,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:44.416Z",
+  "last_run": "2026-12-19T08:24:24.378Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -586,7 +586,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:41.081Z",
+  "last_run": "2026-12-19T08:24:28.920Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -602,7 +602,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:49.725Z",
+  "last_run": "2026-12-19T08:24:31.647Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -618,7 +618,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:43.092Z",
+  "last_run": "2026-12-19T08:24:30.912Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -634,7 +634,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:51.473Z",
+  "last_run": "2026-12-19T08:24:33.202Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -650,7 +650,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:41.505Z",
+  "last_run": "2026-12-19T08:24:29.272Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -666,7 +666,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:45.755Z",
+  "last_run": "2026-12-19T08:24:25.124Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -698,9 +698,9 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:39.987Z",
-  "last_status": "ok",
-  "last_message": "unchanged since last run · 0 seen, 0 new",
+  "last_run": "2026-12-19T08:24:23.029Z",
+  "last_status": "error",
+  "last_message": "fetch failed",
   "item_count": 0
  },
  {
@@ -714,7 +714,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:40.660Z",
+  "last_run": "2026-12-19T08:24:28.468Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -730,7 +730,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:42.413Z",
+  "last_run": "2026-12-19T08:24:30.251Z",
   "last_status": "error",
   "last_message": "HTTP 403 Forbidden for https://www.nwo.nl/en/calls",
   "item_count": 0
@@ -746,7 +746,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:48.883Z",
+  "last_run": "2026-12-19T08:24:27.907Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -762,7 +762,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:45.328Z",
+  "last_run": "2026-12-19T08:24:24.788Z",
   "last_status": "ok",
   "last_message": "unchanged since last run · 0 seen, 0 new",
   "item_count": 0
@@ -778,10 +778,10 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:53.670Z",
+  "last_run": "2026-12-19T08:24:35.258Z",
   "last_status": "ok",
-  "last_message": "25 seen, 0 new",
-  "item_count": 25
+  "last_message": "24 seen, 0 new",
+  "item_count": 24
  },
  {
   "id": "scout-feed-oppdesk",
@@ -794,7 +794,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:40:54.594Z",
+  "last_run": "2026-12-19T08:24:36.190Z",
   "last_status": "ok",
   "last_message": "10 in feed, 5 look relevant · 5 seen, 0 new",
   "item_count": 5
@@ -826,10 +826,10 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:41:32.179Z",
-  "last_status": "error",
-  "last_message": "web search returned nothing (search hits: DuckDuckGo 0, Bing News 0; 0 look like funding calls)",
-  "item_count": 0
+  "last_run": "2026-12-19T08:24:51.452Z",
+  "last_status": "ok",
+  "last_message": "search hits: DuckDuckGo 12, Bing News 0; 8 look like funding calls · 8 seen, 3 new",
+  "item_count": 8
  },
  {
   "id": "scout-web-foundations",
@@ -842,10 +842,10 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:41:18.035Z",
+  "last_run": "2026-12-19T08:25:26.803Z",
   "last_status": "ok",
-  "last_message": "search hits: DuckDuckGo 10, Bing News 4; 9 look like funding calls · 9 seen, 1 new",
-  "item_count": 9
+  "last_message": "search hits: DuckDuckGo 20, Bing News 2; 11 look like funding calls · 11 seen, 1 new",
+  "item_count": 11
  },
  {
   "id": "scout-web-tenders",
@@ -858,10 +858,10 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:41:41.397Z",
-  "last_status": "error",
-  "last_message": "web search returned nothing (search hits: DuckDuckGo 0, Bing News 0; 0 look like funding calls)",
-  "item_count": 0
+  "last_run": "2026-12-19T08:25:01.572Z",
+  "last_status": "ok",
+  "last_message": "search hits: DuckDuckGo 10, Bing News 0; 6 look like funding calls · 6 seen, 3 new",
+  "item_count": 6
  },
  {
   "id": "scout-web-innovation",
@@ -874,9 +874,9 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-18T08:41:03.881Z",
+  "last_run": "2026-12-19T08:25:11.694Z",
   "last_status": "ok",
-  "last_message": "search hits: DuckDuckGo 0, Bing News 1; 1 look like funding calls · 1 seen, 0 new",
-  "item_count": 1
+  "last_message": "search hits: DuckDuckGo 9, Bing News 1; 10 look like funding calls · 10 seen, 0 new",
+  "item_count": 10
  }
 ]
