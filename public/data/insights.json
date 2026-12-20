@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-20T05:16:28.728Z",
+ "updated_at": "2026-12-20T12:35:17.211Z",
  "insights": [
+  {
+   "id": "e8f83c0f852de2a4",
+   "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+   "summary": "This study analyzes global mortality associated with 101 pathogens from 1990 to 2023 as part of the Global Burden of Disease Study. It provides comprehensive epidemiological data useful for prioritizing public health interventions.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216595/",
+   "published_at": "2026-12-20T01:16:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "antimicrobial resistance"
+   ]
+  },
   {
    "id": "98af45b8bb491081",
    "title": "Nipah virus infection-India",
