@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-20T12:35:17.211Z",
+ "updated_at": "2026-12-20T19:24:28.493Z",
  "insights": [
+  {
+   "id": "e7cb3245213c25ec",
+   "title": "Middle East respiratory syndrome (MERS) - China",
+   "summary": "China reported three laboratory-confirmed cases of MERS-CoV, including one death, in Urumqi, Xinjiang, with no identified epidemiological links or travel history.",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+   "published_at": "2026-12-20T16:27:18.000Z",
+   "source_id": "who-don",
+   "source_name": "WHO Disease Outbreak News",
+   "kind": "outbreak",
+   "countries": [
+    "CHN"
+   ],
+   "diseases": [
+    "MERS"
+   ]
+  },
   {
    "id": "e8f83c0f852de2a4",
    "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
