@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "grants",
+   "at": "2026-12-20T07:05:44.154Z",
+   "ok": true,
+   "message": "0 new calls added (5 candidates), 110 tracked · Gemini 1/1 calls ok"
+  },
+  {
    "job": "health",
    "at": "2026-12-20T05:44:27.570Z",
    "ok": true,
@@ -353,12 +359,6 @@
    "at": "2026-12-11T18:35:41.714Z",
    "ok": true,
    "message": "0 new opportunities written up (0 rated High/Medium) from 0 candidates (0 queued for the next run) · Gemini 1/7 calls ok (last error: Gemini gemini-3.1-flash-lite-preview (search) quota: You exceeded your current quota, please check your plan and billing details. For more information on this error, "
-  },
-  {
-   "job": "health",
-   "at": "2026-12-11T15:54:05.618Z",
-   "ok": true,
-   "message": "6 indicators"
   }
  ]
 }
