@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T10:51:15.477Z",
+ "updated_at": "2026-12-21T21:09:59.130Z",
  "insights": [
   {
    "id": "44e47f2018487318",
@@ -43,6 +43,22 @@
    ],
    "diseases": [
     "MERS"
+   ]
+  },
+  {
+   "id": "f54d8346bcaef949",
+   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "summary": "Violence in eastern Democratic Republic of the Congo is hindering health workers from containing the Ebola outbreak. The WHO has called for an urgent halt to fighting to allow access to affected communities.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+   "published_at": "2026-12-20T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [
+    "COD"
+   ],
+   "diseases": [
+    "Ebola"
    ]
   },
   {
