@@ -10,9 +10,9 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-21T09:30:16.834Z",
+  "last_run": "2026-12-21T21:50:38.496Z",
   "last_status": "ok",
-  "last_message": "60 items, 0 new",
+  "last_message": "60 items, 1 new",
   "item_count": 60
  },
  {
@@ -26,7 +26,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-21T09:30:18.323Z",
+  "last_run": "2026-12-21T21:50:40.708Z",
   "last_status": "ok",
   "last_message": "60 items, 0 new",
   "item_count": 60
@@ -42,7 +42,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-21T09:30:18.763Z",
+  "last_run": "2026-12-21T21:50:41.519Z",
   "last_status": "ok",
   "last_message": "1 items, 0 new",
   "item_count": 1
@@ -74,9 +74,9 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-21T09:30:17.858Z",
+  "last_run": "2026-12-21T21:50:39.925Z",
   "last_status": "ok",
-  "last_message": "20 items, 0 new",
+  "last_message": "20 items, 1 new",
   "item_count": 20
  },
  {
