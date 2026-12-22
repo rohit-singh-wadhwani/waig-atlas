@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-21T21:09:59.130Z",
+ "updated_at": "2026-12-22T02:44:29.924Z",
  "insights": [
+  {
+   "id": "515de8824c7a36a6",
+   "title": "Cost-effectiveness of utilizing CAD in an active case finding community screening program to detect TB in Tamil Nadu, India.",
+   "summary": "This study evaluates the cost-effectiveness of using computer-aided detection (CAD) for active tuberculosis case finding in community screenings in Tamil Nadu, India.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43222392/",
+   "published_at": "2026-12-21T17:38:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "Tuberculosis"
+   ]
+  },
   {
    "id": "44e47f2018487318",
    "title": "Record-Breaking El Niño: What It Means & How It Affects Your Health",
