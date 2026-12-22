@@ -10,7 +10,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T09:28:27.582Z",
+  "last_run": "2026-12-22T20:00:48.611Z",
   "last_status": "ok",
   "last_message": "60 items, 0 new",
   "item_count": 60
@@ -26,7 +26,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T09:28:26.842Z",
+  "last_run": "2026-12-22T20:00:51.213Z",
   "last_status": "ok",
   "last_message": "60 items, 0 new",
   "item_count": 60
@@ -42,10 +42,10 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T09:28:24.856Z",
+  "last_run": "2026-12-22T20:00:49.396Z",
   "last_status": "ok",
-  "last_message": "1 items, 0 new",
-  "item_count": 1
+  "last_message": "4 items, 4 new",
+  "item_count": 4
  },
  {
   "id": "fundsforngos-health",
@@ -74,7 +74,7 @@
   "kind": null,
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T09:28:25.841Z",
+  "last_run": "2026-12-22T20:00:50.730Z",
   "last_status": "ok",
   "last_message": "20 items, 0 new",
   "item_count": 20
