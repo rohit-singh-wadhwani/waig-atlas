@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-22T10:27:56.899Z",
+ "updated_at": "2026-12-22T19:27:13.805Z",
  "insights": [
+  {
+   "id": "ddc497966312b0ca",
+   "title": "Discriminating Pulmonary Tuberculosis from Sarcoidosis with Routine Serological and Imaging Markers: A Temporal-Validation Study from the Shihezi Granulomatous Lung Disease Cohort.",
+   "summary": "This temporal-validation study evaluates routine serological and imaging markers to differentiate pulmonary tuberculosis from sarcoidosis. The findings may help improve diagnostic accuracy in respiratory health programmes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225620/",
+   "published_at": "2026-12-22T05:33:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "Tuberculosis"
+   ]
+  },
   {
    "id": "715c80fc7b359c26",
    "title": "Vibrational Spectroscopy and Machine Learning for Arbovirus Diagnostics: Advances, Limitations, and Perspectives.",
