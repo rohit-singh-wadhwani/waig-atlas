@@ -1,6 +1,98 @@
 {
- "updated_at": "2026-12-23T01:28:55.169Z",
+ "updated_at": "2026-12-23T10:23:44.078Z",
  "insights": [
+  {
+   "id": "27365f8b6ee3c593",
+   "title": "Dr Tedros congratulates Sudan on the reopening of the Mycetoma Research Centre.",
+   "summary": "The Mycetoma Research Centre in Khartoum, Sudan, has reopened after being severely damaged during the conflict, resuming its work on the neglected tropical disease.",
+   "url": "https://www.youtube.com/watch?v=tNKN3r2BPfM",
+   "published_at": "2026-12-23T09:02:07.000Z",
+   "source_id": "who-youtube",
+   "source_name": "WHO on YouTube",
+   "kind": "news",
+   "countries": [
+    "SDN"
+   ],
+   "diseases": [
+    "mycetoma"
+   ]
+  },
+  {
+   "id": "6a0c5e627bbbde57",
+   "title": "Precision tuberculosis management: Emerging roles of artificial intelligence, genomics, and pharmacist-led therapeutic optimization.",
+   "summary": "This study explores the emerging roles of artificial intelligence, genomics, and pharmacist-led optimization in precision tuberculosis management.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228510/",
+   "published_at": "2026-12-22T23:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "37a8de354ff20a80",
+   "title": "The PRAMAN India study: First systematic review and meta-analysis of Anti-Tuberculosis Prescription practices in non-programmatic settings in India.",
+   "summary": "This systematic review and meta-analysis examines anti-tuberculosis prescription practices in non-programmatic settings in India.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228507/",
+   "published_at": "2026-12-22T23:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "66dfe68b2d5ccc3e",
+   "title": "End-to-end multi-task deep learning framework for simultaneous pulmonary tuberculosis detection, radiographic severity staging, and automated lung field segmentation from chest X-ray images.",
+   "summary": "Researchers propose an end-to-end multi-task deep learning framework for simultaneous pulmonary tuberculosis detection, radiographic staging, and lung segmentation from chest X-rays.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228489/",
+   "published_at": "2026-12-22T23:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "01b895421b03c0df",
+   "title": "Emerging frontiers in tuberculosis treatment: Novel therapeutics and artificial intelligence driven drug repurposing.",
+   "summary": "This paper discusses novel therapeutics and artificial intelligence-driven drug repurposing as emerging frontiers in tuberculosis treatment.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228483/",
+   "published_at": "2026-12-22T23:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "b9f221bc8f1ec53d",
+   "title": "Why India needs better statistical evidence on geriatric tuberculosis: Current gaps and future research priorities.",
+   "summary": "An analysis of current gaps and research priorities highlights the need for better statistical evidence on geriatric tuberculosis in India.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228482/",
+   "published_at": "2026-12-22T23:29:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
   {
    "id": "ddc497966312b0ca",
    "title": "Discriminating Pulmonary Tuberculosis from Sarcoidosis with Routine Serological and Imaging Markers: A Temporal-Validation Study from the Shihezi Granulomatous Lung Disease Cohort.",
