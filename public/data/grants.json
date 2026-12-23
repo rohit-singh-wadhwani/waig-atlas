@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:50:05.903Z",
+ "updated_at": "2026-12-23T09:06:20.079Z",
  "grants": [
   {
    "id": "f4a4ef7d5c8b0fd4",
@@ -3581,6 +3581,40 @@
    "notes": null,
    "added_by": null,
    "updated_at": "2026-11-07T21:06:34.547621+00:00"
+  },
+  {
+   "id": "sc_ac1f1d95c1b7fade",
+   "title": "Alliance for Medical Access 2027 Call for Proposals",
+   "funder": "Alliance for Medical Access",
+   "summary": "The Alliance for Medical Access 2027 Call for Proposals supports local health organizations in Africa and Asia implementing concrete healthcare-access projects, specifically focusing on maternal and child health. This aligns well with WAIG's priority themes in maternal and child health and operations in Sub-Saharan Africa and South Asia.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": "2027-01-15",
+   "open_date": null,
+   "eligibility": "NPO or local health organization",
+   "requirements": "Must be a local health organization implementing concrete healthcare-access projects in Africa or Asia.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [],
+   "url": "https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals/",
+   "source_id": "scout-feed-oppdesk",
+   "source_name": "Opportunity Desk: grants (feed)",
+   "fetched_at": "2026-12-23T09:01:32.176+00:00",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "curated": false,
+   "deadline_text": "Deadline: January 15, 2027",
+   "sector": "Healthcare (Maternal and Child Health)",
+   "fit": null,
+   "eligible_as": null,
+   "geography": "Africa and Asia",
+   "notes": null,
+   "added_by": null,
+   "updated_at": "2026-12-23T09:01:32.176+00:00"
   }
  ]
 }
