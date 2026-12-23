@@ -122,10 +122,10 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:26:58.210Z",
-  "last_status": "ok",
-  "last_message": "1 recent items, 0 new",
-  "item_count": 1
+  "last_run": "2026-12-23T01:28:15.645Z",
+  "last_status": "error",
+  "last_message": "HTTP 500 Internal Server Error for https://www.who.int/rss-feeds/news-english.xml",
+  "item_count": 0
  },
  {
   "id": "who-don",
@@ -138,7 +138,7 @@
   "kind": "outbreak",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:27:03.612Z",
+  "last_run": "2026-12-23T01:28:53.491Z",
   "last_status": "ok",
   "last_message": "23 recent items, 0 new",
   "item_count": 23
@@ -154,7 +154,7 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:26:21.671Z",
+  "last_run": "2026-12-23T01:28:54.522Z",
   "last_status": "ok",
   "last_message": "30 recent items, 0 new",
   "item_count": 30
@@ -170,9 +170,9 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:26:57.705Z",
+  "last_run": "2026-12-23T01:28:14.795Z",
   "last_status": "ok",
-  "last_message": "25 recent items, 1 new",
+  "last_message": "25 recent items, 0 new",
   "item_count": 25
  },
  {
@@ -186,7 +186,7 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:27:02.811Z",
+  "last_run": "2026-12-23T01:28:51.590Z",
   "last_status": "ok",
   "last_message": "20 recent items, 0 new",
   "item_count": 20
@@ -202,7 +202,7 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:27:03.131Z",
+  "last_run": "2026-12-23T01:28:52.581Z",
   "last_status": "ok",
   "last_message": "15 recent items, 0 new",
   "item_count": 15
@@ -218,9 +218,9 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:26:59.152Z",
+  "last_run": "2026-12-23T01:28:49.256Z",
   "last_status": "error",
-  "last_message": "Gemini failed: no model available",
+  "last_message": "Gemini model gemini-2.5-flash-lite not available",
   "item_count": 0
  },
  {
@@ -234,9 +234,9 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:26:54.703Z",
+  "last_run": "2026-12-23T01:28:54.789Z",
   "last_status": "error",
-  "last_message": "Gemini model gemini-2.5-flash-lite not available",
+  "last_message": "Gemini failed: no model available",
   "item_count": 0
  },
  {
@@ -346,7 +346,7 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2026-12-22T19:26:21.218Z",
+  "last_run": "2026-12-23T01:28:54.122Z",
   "last_status": "ok",
   "last_message": "40 recent items, 0 new",
   "item_count": 40
