@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-23T10:23:44.078Z",
+ "updated_at": "2026-12-23T19:07:08.903Z",
  "insights": [
+  {
+   "id": "cb201eb7d68525b9",
+   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "summary": "The WHO has declared Kenya free of Ebola after 42 days without new cases, while advising continued regional vigilance.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+   "published_at": "2026-12-23T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [
+    "KEN"
+   ],
+   "diseases": [
+    "Ebola"
+   ]
+  },
+  {
+   "id": "942442948b110d1d",
+   "title": "A cloud-enabled intelligent healthcare framework for district-level dengue risk forecasting using hybrid machine learning and climate-driven SIR modeling.",
+   "summary": "Researchers proposed a cloud-enabled healthcare framework utilizing hybrid machine learning and climate-driven SIR modeling for district-level dengue risk forecasting.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230808/",
+   "published_at": "2026-12-23T11:30:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
+  },
   {
    "id": "27365f8b6ee3c593",
    "title": "Dr Tedros congratulates Sudan on the reopening of the Mycetoma Research Centre.",
@@ -5341,6 +5371,20 @@
    ],
    "diseases": [
     "Ebola"
+   ]
+  },
+  {
+   "id": "37742558455d07be",
+   "title": "Machine learning framework for prediction of drug-induced liver injury in patients on antitubercular therapy: Multicentric study.",
+   "summary": "A multicentric study developed a machine learning framework to predict drug-induced liver injury in patients undergoing antitubercular therapy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42788765/",
+   "published_at": "2026-09-25T11:45:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
    ]
   },
   {
