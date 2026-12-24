@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-24T01:34:07.806Z",
+ "updated_at": "2026-12-24T10:39:05.433Z",
  "insights": [
+  {
+   "id": "bee1ceb622d0a682",
+   "title": "An intelligent heuristic optimization and transformer-driven deep ensemble framework with ASPP for automated TB screening from chest X-rays.",
+   "summary": "Researchers propose an intelligent heuristic optimization and transformer-driven deep ensemble framework for automated tuberculosis screening using chest X-rays.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234577/",
+   "published_at": "2026-12-23T23:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [
+    "IND"
+   ],
+   "diseases": [
+    "Tuberculosis"
+   ]
+  },
+  {
+   "id": "db3d0e546eb9894a",
+   "title": "Automated tuberculosis detection using YOLOv9-E and Bio-GPT: A deep learning framework for computer-aided diagnosis and medical report generation.",
+   "summary": "A deep learning framework combining YOLOv9-E and Bio-GPT is developed for automated tuberculosis detection and medical report generation from chest radiographs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234550/",
+   "published_at": "2026-12-23T23:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "Tuberculosis"
+   ]
+  },
+  {
+   "id": "a89e6a226ab93a6a",
+   "title": "Tuberculosis forecasting in ASEAN: A GBD 2023 analysis with SDG 3.3.2 projections to 2030.",
+   "summary": "This study analyzes tuberculosis trends and forecasts in ASEAN countries using Global Burden of Disease data to project progress toward Sustainable Development Goal targets for 2030.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234548/",
+   "published_at": "2026-12-23T23:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "Tuberculosis"
+   ]
+  },
   {
    "id": "cb201eb7d68525b9",
    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
