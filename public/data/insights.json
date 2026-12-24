@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-24T10:39:05.433Z",
+ "updated_at": "2026-12-24T18:55:28.513Z",
  "insights": [
+  {
+   "id": "e970f73067ac3d65",
+   "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "summary": "Sudan's health ministry launched a second round of a polio vaccination campaign across 12 states to reach approximately 6.6 million children under five, with support from WHO and UNICEF.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+   "published_at": "2026-12-24T12:00:00.000Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [
+    "SDN"
+   ],
+   "diseases": [
+    "polio"
+   ]
+  },
   {
    "id": "bee1ceb622d0a682",
    "title": "An intelligent heuristic optimization and transformer-driven deep ensemble framework with ASPP for automated TB screening from chest X-rays.",
