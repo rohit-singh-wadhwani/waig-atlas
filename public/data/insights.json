@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T18:49:26.774Z",
+ "updated_at": "2026-12-26T01:18:48.627Z",
  "insights": [
   {
    "id": "e970f73067ac3d65",
@@ -5655,18 +5655,6 @@
    "source_id": "who-don",
    "source_name": "WHO Disease Outbreak News",
    "kind": "outbreak",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "5f65c20fc6d4d3ba",
-   "title": "The calf holobiont under challenge: longitudinal microbiota-pathogen dynamics and respiratory health.",
-   "summary": "Veterinary research. Monié-Ibanes M, Sikht FZ, Hygonenq MC",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42665823/",
-   "published_at": "2026-08-28T00:00:00.000Z",
-   "source_id": "pubmed-cough-acoustics",
-   "source_name": "PubMed: cough acoustics",
-   "kind": "research",
    "countries": [],
    "diseases": []
   }
