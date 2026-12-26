@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:16:16.832Z",
+ "updated_at": "2026-12-26T17:44:37.593Z",
  "insights": [
   {
    "id": "e970f73067ac3d65",
@@ -5643,18 +5643,6 @@
    "source_id": "pubmed-cough-acoustics",
    "source_name": "PubMed: cough acoustics",
    "kind": "research",
-   "countries": [],
-   "diseases": []
-  },
-  {
-   "id": "2b81df1fcde0391a",
-   "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
-   "summary": "Since the last Disease Outbreak News was published on 14 August 2026, the outbreak has spread from 54 to 60 health zones. The number of affected provinces stands at six out of 26 provinces of the country: Bas-Uélé, Haut-Uélé, Ituri, North Kivu, South Kivu, and Tshopo. Six additional health zones rep",
-   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON616",
-   "published_at": "2026-08-28T15:28:00.000Z",
-   "source_id": "who-don",
-   "source_name": "WHO Disease Outbreak News",
-   "kind": "outbreak",
    "countries": [],
    "diseases": []
   }
