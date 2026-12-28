@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-28T11:50:07.827Z",
+ "updated_at": "2026-12-28T22:41:16.297Z",
  "insights": [
+  {
+   "id": "05c9d1d635912e65",
+   "title": "Neural Networks for Dengue Forecasting: A Systematic Review.",
+   "summary": "This systematic review examines the application of neural networks for forecasting dengue outbreaks.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248615/",
+   "published_at": "2026-12-28T17:33:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
+  },
   {
    "id": "fddd4c673458befa",
    "title": "12 reasons to be optimistic about global health in 2026",
