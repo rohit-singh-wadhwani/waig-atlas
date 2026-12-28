@@ -1,6 +1,18 @@
 {
- "updated_at": "2026-12-28T01:19:57.159Z",
+ "updated_at": "2026-12-28T11:50:07.827Z",
  "insights": [
+  {
+   "id": "fddd4c673458befa",
+   "title": "12 reasons to be optimistic about global health in 2026",
+   "summary": "The WHO reports significant progress in global health and disease prevention entering 2026, despite ongoing funding and conflict challenges.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+   "published_at": "2026-12-28T11:49:23.031Z",
+   "source_id": "un-news-health",
+   "source_name": "UN News: health",
+   "kind": "news",
+   "countries": [],
+   "diseases": []
+  },
   {
    "id": "e970f73067ac3d65",
    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
