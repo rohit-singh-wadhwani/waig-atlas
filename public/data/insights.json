@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-29T07:22:21.183Z",
+ "updated_at": "2026-12-29T17:23:57.236Z",
  "insights": [
+  {
+   "id": "9e16cc6c3c13ddb6",
+   "title": "Mechanistic roles of MicroRNAs in antimicrobial resistance and treatment response: from host-pathogen regulation to biomarkers and therapeutic opportunities.",
+   "summary": "This review examines the mechanistic roles of microRNAs in antimicrobial resistance and host-pathogen regulation, highlighting potential new biomarkers and therapeutic opportunities.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43253068/",
+   "published_at": "2026-12-29T12:00:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "dba86de00626a130",
+   "title": "Integrated machine learning, molecular docking, ADMET profiling, and molecular dynamics for the identification of potential InhA inhibitors from NPDBEjeCol database.",
+   "summary": "Researchers applied integrated machine learning, molecular docking, and simulation techniques to identify potential InhA inhibitors for drug discovery.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250591/",
+   "published_at": "2026-12-29T12:00:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
+  {
+   "id": "3556a8a8804c270c",
+   "title": "Dengue diagnostics across the clinical course: Current methods, clinical strategies, and emerging technologies.",
+   "summary": "This article reviews current methods, clinical strategies, and emerging technologies for diagnosing dengue across different stages of the clinical course.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250533/",
+   "published_at": "2026-12-29T12:00:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "dengue"
+   ]
+  },
   {
    "id": "05c9d1d635912e65",
    "title": "Neural Networks for Dengue Forecasting: A Systematic Review.",
