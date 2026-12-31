@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-31T06:45:47.860Z",
+ "updated_at": "2026-12-31T17:20:15.729Z",
  "insights": [
+  {
+   "id": "c7987cf55e59578e",
+   "title": "A Comprehensive Review: YOLO-Based Object Detection for Parasite Identification in Medical Image Analysis.",
+   "summary": "This review examines the application of YOLO-based object detection algorithms for identifying parasites in medical images.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43261354/",
+   "published_at": "2026-12-31T11:28:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "malaria"
+   ]
+  },
   {
    "id": "1627b754ec7fd665",
    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
