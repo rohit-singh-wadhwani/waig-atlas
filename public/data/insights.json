@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T17:35:34.309Z",
+ "updated_at": "2027-01-01T23:50:45.698Z",
  "insights": [
   {
    "id": "c9431c5aeb4e68b0",
@@ -5696,34 +5696,6 @@
    "summary": "A machine learning and free energy perturbation approach was used to identify novel drug candidate molecules targeting the Mycobacterium tuberculosis KasA protein.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42693318/",
    "published_at": "2026-09-04T05:36:00.000Z",
-   "source_id": "pubmed-ai-tb-malaria-dengue",
-   "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
-   "countries": [],
-   "diseases": [
-    "tuberculosis"
-   ]
-  },
-  {
-   "id": "e10cd4d06ff0568f",
-   "title": "Machine learning approaches to identify rare fungal and tuberculous infections in hospitalized patients.",
-   "summary": "The study demonstrates machine learning methods to help identify rare fungal and tuberculous infections among hospitalized patients.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42691871/",
-   "published_at": "2026-09-03T23:36:00.000Z",
-   "source_id": "pubmed-ai-tb-malaria-dengue",
-   "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
-   "countries": [],
-   "diseases": [
-    "tuberculosis"
-   ]
-  },
-  {
-   "id": "7e19243b7d04a648",
-   "title": "Global freshwater resistomes reveal environmental signatures associated with the burden of drug-resistant tuberculosis.",
-   "summary": "An analysis of global freshwater resistomes explores environmental signatures linked to the burden of drug-resistant tuberculosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42692396/",
-   "published_at": "2026-09-03T23:36:00.000Z",
    "source_id": "pubmed-ai-tb-malaria-dengue",
    "source_name": "PubMed: AI for TB, malaria, dengue",
    "kind": "research",
