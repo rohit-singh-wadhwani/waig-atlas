@@ -1,6 +1,20 @@
 {
- "updated_at": "2027-01-01T07:12:26.354Z",
+ "updated_at": "2027-01-01T17:35:34.309Z",
  "insights": [
+  {
+   "id": "c9431c5aeb4e68b0",
+   "title": "Bayesian spatial survival modelling with a machine learning risk index: a two-stage method for time to clinical improvement in tuberculosis.",
+   "summary": "This study introduces a two-stage method combining Bayesian spatial survival modeling with a machine learning risk index to analyze time to clinical improvement in tuberculosis patients.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265188/",
+   "published_at": "2027-01-01T11:27:00.000Z",
+   "source_id": "pubmed-ai-tb-malaria-dengue",
+   "source_name": "PubMed: AI for TB, malaria, dengue",
+   "kind": "research",
+   "countries": [],
+   "diseases": [
+    "tuberculosis"
+   ]
+  },
   {
    "id": "c7987cf55e59578e",
    "title": "A Comprehensive Review: YOLO-Based Object Detection for Parasite Identification in Medical Image Analysis.",
