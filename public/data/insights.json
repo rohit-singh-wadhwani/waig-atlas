@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T23:43:45.512Z",
+ "updated_at": "2027-01-01T07:12:26.354Z",
  "insights": [
   {
    "id": "c7987cf55e59578e",
@@ -5716,36 +5716,6 @@
    "countries": [],
    "diseases": [
     "tuberculosis"
-   ]
-  },
-  {
-   "id": "1ef273119b96180b",
-   "title": "AI-assisted tuberculosis smear microscopy in a low-incidence hospital laboratory yields incremental diagnostic improvement alongside measurable workflow efficiency.",
-   "summary": "Evaluation of AI-assisted tuberculosis smear microscopy in a hospital laboratory shows both diagnostic improvements and increased workflow efficiency.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42685556/",
-   "published_at": "2026-09-03T01:19:00.000Z",
-   "source_id": "pubmed-ai-tb-malaria-dengue",
-   "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
-   "countries": [],
-   "diseases": [
-    "tuberculosis"
-   ]
-  },
-  {
-   "id": "1309bcf3ae1e2938",
-   "title": "Hybrid probabilistic forecasting of under-five malaria admissions in Ghana: A Gaussian process regression with Holt-Winters smoothing.",
-   "summary": "A hybrid probabilistic forecasting model using Gaussian process regression and Holt-Winters smoothing was developed to predict under-five malaria admissions in Ghana.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42685512/",
-   "published_at": "2026-09-03T01:19:00.000Z",
-   "source_id": "pubmed-ai-tb-malaria-dengue",
-   "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
-   "countries": [
-    "GHA"
-   ],
-   "diseases": [
-    "malaria"
    ]
   }
  ]
