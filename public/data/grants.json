@@ -1,6 +1,38 @@
 {
- "updated_at": "2026-12-31T20:41:16.054Z",
+ "updated_at": "2027-01-01T08:54:12.383Z",
  "grants": [
+  {
+   "id": "dd2c79ccaed163d0",
+   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings",
+   "funder": "National Institutes of Health",
+   "summary": "Funds pragmatic clinical trials conducted in health care and public health settings for research institutions and public health organizations. It supports evaluating interventions in real-world settings.",
+   "amount_text": null,
+   "amount_usd": null,
+   "deadline": "2029-11-09",
+   "open_date": "2026-12-04",
+   "eligibility": "Eligible domestic and foreign institutions, including non-profits and public entities.",
+   "requirements": "Conduct a pragmatic clinical trial with a UG3/UH3 phased award structure.",
+   "countries": [
+    "GLOBAL"
+   ],
+   "regions": [],
+   "themes": [
+    "public health",
+    "clinical trials",
+    "health care"
+   ],
+   "url": "https://www.grants.gov/search-results-detail/362108",
+   "source_id": "grantsgov-health-ai",
+   "source_name": "Grants.gov: AI in health",
+   "fetched_at": "2027-01-01T08:54:12.383Z",
+   "score": null,
+   "strengths": [],
+   "weaknesses": [],
+   "score_reason": null,
+   "fit": null,
+   "eligible_as": null,
+   "notes": null
+  },
   {
    "id": "f4a4ef7d5c8b0fd4",
    "title": "Science of Learning and Augmented Intelligence (SL)",
