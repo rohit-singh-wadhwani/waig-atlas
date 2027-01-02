@@ -122,7 +122,7 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:22.577Z",
+  "last_run": "2027-01-02T16:25:04.010Z",
   "last_status": "ok",
   "last_message": "1 recent items, 0 new",
   "item_count": 1
@@ -138,7 +138,7 @@
   "kind": "outbreak",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:16.954Z",
+  "last_run": "2027-01-02T16:25:05.602Z",
   "last_status": "error",
   "last_message": "HTTP 500 Internal Server Error for https://www.who.int/api/news/diseaseoutbreaknews?sf_culture=en&$orderby=PublicationDateAndTime%20desc&$top=40",
   "item_count": 0
@@ -154,7 +154,7 @@
   "kind": "news",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:15.378Z",
+  "last_run": "2027-01-02T16:24:26.052Z",
   "last_status": "ok",
   "last_message": "30 recent items, 0 new",
   "item_count": 30
@@ -170,7 +170,7 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:14.914Z",
+  "last_run": "2027-01-02T16:24:25.088Z",
   "last_status": "ok",
   "last_message": "24 recent items, 0 new",
   "item_count": 24
@@ -186,7 +186,7 @@
   "kind": "research",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:19.847Z",
+  "last_run": "2027-01-02T16:24:28.641Z",
   "last_status": "ok",
   "last_message": "20 recent items, 0 new",
   "item_count": 20
@@ -202,10 +202,10 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:12.341Z",
-  "last_status": "error",
-  "last_message": "HTTP 503 Service Unavailable for https://www.youtube.com/feeds/videos.xml?channel_id=UC07-dOwgza1IguKA86jqxNA",
-  "item_count": 0
+  "last_run": "2027-01-02T16:25:04.906Z",
+  "last_status": "ok",
+  "last_message": "15 recent items, 0 new",
+  "item_count": 15
  },
  {
   "id": "gemini-ministry-updates",
@@ -218,9 +218,9 @@
   "kind": "social",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:21.430Z",
+  "last_run": "2027-01-02T16:25:02.763Z",
   "last_status": "error",
-  "last_message": "Gemini failed: no model available",
+  "last_message": "Gemini model gemini-2.5-flash-lite not available",
   "item_count": 0
  },
  {
@@ -234,9 +234,9 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:11.234Z",
+  "last_run": "2027-01-02T16:25:04.307Z",
   "last_status": "error",
-  "last_message": "Gemini model gemini-2.5-flash-lite not available",
+  "last_message": "Gemini failed: no model available",
   "item_count": 0
  },
  {
@@ -346,7 +346,7 @@
   "kind": "tender",
   "unit": null,
   "display_name": null,
-  "last_run": "2027-01-02T06:43:20.612Z",
+  "last_run": "2027-01-02T16:24:29.111Z",
   "last_status": "ok",
   "last_message": "40 recent items, 0 new",
   "item_count": 40
