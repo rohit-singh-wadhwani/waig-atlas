@@ -2,6 +2,12 @@
  "runs": [
   {
    "job": "insights",
+   "at": "2027-01-02T06:43:22.890Z",
+   "ok": true,
+   "message": "0 new insights (0 candidates), 398 kept · Gemini 0/6 calls ok (last error: Gemini gemini-3.1-flash-lite-preview (search) quota: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-)"
+  },
+  {
+   "job": "insights",
    "at": "2027-01-01T23:50:45.700Z",
    "ok": true,
    "message": "0 new insights (0 candidates), 399 kept · Gemini 0/6 calls ok (last error: Gemini gemini-3.1-flash-lite-preview (search) quota: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-)"
@@ -351,12 +357,6 @@
   {
    "job": "insights",
    "at": "2026-12-25T18:49:26.775Z",
-   "ok": true,
-   "message": "0 new insights (0 candidates), 397 kept · Gemini 0/6 calls ok (last error: Gemini gemini-3.1-flash-lite-preview (search) quota: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-)"
-  },
-  {
-   "job": "insights",
-   "at": "2026-12-25T10:46:30.874Z",
    "ok": true,
    "message": "0 new insights (0 candidates), 397 kept · Gemini 0/6 calls ok (last error: Gemini gemini-3.1-flash-lite-preview (search) quota: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-)"
   }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T23:50:45.698Z",
+ "updated_at": "2027-01-02T06:43:22.887Z",
  "insights": [
   {
    "id": "c9431c5aeb4e68b0",
@@ -5688,20 +5688,6 @@
    ],
    "diseases": [
     "Dengue"
-   ]
-  },
-  {
-   "id": "fb6bae4cdd5bddcb",
-   "title": "Free energy perturbation and machine learning-assisted identification of novel molecules for the Mycobacterium tuberculosis KasA protein: a fragment-based drug design approach.",
-   "summary": "A machine learning and free energy perturbation approach was used to identify novel drug candidate molecules targeting the Mycobacterium tuberculosis KasA protein.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42693318/",
-   "published_at": "2026-09-04T05:36:00.000Z",
-   "source_id": "pubmed-ai-tb-malaria-dengue",
-   "source_name": "PubMed: AI for TB, malaria, dengue",
-   "kind": "research",
-   "countries": [],
-   "diseases": [
-    "tuberculosis"
    ]
   }
  ]
